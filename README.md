@@ -6,11 +6,17 @@
 
 | Datei | Inhalt |
 |---|---|
-| `spielklassen/verzeichnis.json` | Welche Landesverbände es gibt, mit Stand und Dateiname |
+| `spielklassen/verzeichnis.json` | Welche Listen es gibt, mit Verband, Stand, Fassung und Dateiname |
 | `spielklassen/tfv.json` | Spielklassen des Thüringer Fußball-Verbands, Stand 01.07.2026 |
-| `ordnungen/verzeichnis.json` | Welche Spesenordnungen es gibt, mit Verband, Gültigkeit und Dateiname |
+| `ordnungen/verzeichnis.json` | Welche Spesenordnungen es gibt, mit Verband, Gültigkeit, Fassung und Dateiname |
 | `ordnungen/tfv-2026-07.json` | Spesenordnung des TFV, gültig ab 01.07.2026 |
 | `ordnungen/tfv-2025-07.json` | Spesenordnung des TFV für die Saison 2025/26 |
+
+## Dateien ändern sich nicht
+
+Eine veröffentlichte Datei bleibt für immer, wie sie ist. Wird eine Liste oder eine Ordnung berichtigt, erscheint eine neue Datei mit der nächsten Fassung, zum Beispiel `tfv-2026-07-f2.json` neben `tfv-2026-07.json`. Die Verzeichnisse nennen zu jedem Eintrag die Fassung und den Dateinamen.
+
+Die App merkt sich, welche Dateien sie eingelesen hat. Beim Einlesen fragt sie nur das Verzeichnis: Gibt es keine neuere Fassung, lädt sie nichts. Gibt es eine, liest sie nur diese ein.
 
 ## Aufbau einer Liste
 
@@ -49,5 +55,6 @@ Die Dateien werden aus dem Quelltext der App erzeugt und hier unverändert abgel
 - Änderungen kommen nur über einen Pull Request nach `main`, direkte Pushes sind gesperrt. Das gilt auch für Administratoren.
 - Force-Push und Löschen von `main` sind gesperrt.
 - Ein Pull Request lässt sich erst mergen, wenn die Prüfung `pruefen` bestanden ist.
+- Die Prüfung lehnt jeden Pull Request ab, der eine vorhandene Datei unter `ordnungen/` oder `spielklassen/` ändert, umbenennt oder löscht. Ausgenommen sind nur die beiden Dateien `verzeichnis.json`.
 
 Die Prüfung (`pruefen.mjs`, läuft ohne Abhängigkeiten mit `node pruefen.mjs`) kontrolliert jede Datei: gültiges JSON, erwartete Felder, Kennungen, Beträge im Rahmen (Pauschalen bis 1.000 €, Kilometersätze bis 2 €) und dass jede Spielklasse auf einen Satz zeigt, den die aktuelle Ordnung des Verbands kennt. Dateien, die nicht im Verzeichnis stehen, werden abgelehnt.

@@ -1,6 +1,10 @@
 // Prüft die Dateien dieses Repos, bevor sie nach main kommen: gültiges JSON, erwartete Felder,
-// Kennungen, Mengen und Beträge im Rahmen. Läuft ohne Abhängigkeiten: node pruefen.mjs
+// Kennungen, Fassungen, Mengen und Beträge im Rahmen. Läuft ohne Abhängigkeiten: node pruefen.mjs
 // Die App prüft dieselben Dinge beim Laden noch einmal selbst.
+//
+// Veröffentlichte Dateien ändern sich nie. Eine Berichtigung erscheint als neue Datei mit der nächsten
+// Fassung: tfv-2026-07.json, dann tfv-2026-07-f2.json. Dass vorhandene Dateien unverändert bleiben,
+// prüft der Workflow (.github/workflows/pruefen.yml) gegen den Stand von main.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 
 const fehler = [];
@@ -15,6 +19,10 @@ const FUNKTIONEN = ['SR', 'SRA', 'VIERTER', 'PATE', 'BEOBACHTER'];
 const VERKEHRSMITTEL = ['PKW', 'MOTORRAD'];
 const MAX_PAUSCHALE = 100_000; // 1.000,00 € in Cent
 const MAX_JE_KM = 200; // 2,00 € in Cent
+
+const fassungGut = (w) => Number.isInteger(w) && w >= 1 && w <= 999;
+/** Dateiname aus Kennung und Fassung: erste Fassung ohne Zusatz, danach -f2, -f3 … */
+const dateiname = (kennung, fassung) => (fassung === 1 ? `${kennung}.json` : `${kennung}-f${fassung}.json`);
 
 const objekt = (w) => typeof w === 'object' && w !== null && !Array.isArray(w);
 const text = (w, max) => typeof w === 'string' && w.trim() !== '' && w.length <= max;
@@ -93,8 +101,10 @@ function pruefeOrdnung(datei, o, eintrag) {
       if (o.regeln.vierterWie !== undefined && !FUNKTIONEN.includes(o.regeln.vierterWie)) melde(datei, 'unbekannte Funktion bei „vierterWie“.');
     }
   }
+  // Maßgeblich für die Spielklassen: die jüngste Ordnung des Verbands in ihrer höchsten Fassung.
   const bisher = saetzeJeVerband.get(eintrag.verband);
-  if (!bisher || o.gueltigAb > bisher.gueltigAb) saetzeJeVerband.set(eintrag.verband, { gueltigAb: o.gueltigAb, ids, ordnung: o.id });
+  const neuer = !bisher || o.gueltigAb > bisher.gueltigAb || (o.gueltigAb === bisher.gueltigAb && eintrag.fassung > bisher.fassung);
+  if (neuer) saetzeJeVerband.set(eintrag.verband, { gueltigAb: o.gueltigAb, fassung: eintrag.fassung, ids, ordnung: eintrag.datei });
 }
 
 function pruefeOrdnungen() {
@@ -107,13 +117,14 @@ function pruefeOrdnungen() {
   for (const e of v.ordnungen) {
     const gut =
       objekt(e) && typeof e.verband === 'string' && KUERZEL.test(e.verband) && text(e.verbandName, 60) && typeof e.id === 'string' && KENNUNG.test(e.id) &&
-      text(e.name, 100) && DATUM.test(e.gueltigAb ?? '') && (e.gueltigBis === undefined || DATUM.test(e.gueltigBis)) && e.datei === `${e.id}.json`;
+      text(e.name, 100) && DATUM.test(e.gueltigAb ?? '') && (e.gueltigBis === undefined || DATUM.test(e.gueltigBis)) && fassungGut(e.fassung) &&
+      e.datei === dateiname(e.id, e.fassung);
     if (!gut) {
-      melde(datei, `ungültiger Eintrag ${JSON.stringify(objekt(e) ? e.id : e)} (die Datei muss wie die Kennung heißen).`);
+      melde(datei, `ungültiger Eintrag ${JSON.stringify(objekt(e) ? e.id : e)} (Fassung ab 1; die Datei heißt wie die Kennung, ab Fassung 2 mit -f2, -f3 …).`);
       continue;
     }
-    if (ids.has(e.id)) melde(datei, `Ordnung „${e.id}“ steht doppelt im Verzeichnis.`);
-    ids.add(e.id);
+    if (ids.has(e.datei)) melde(datei, `Ordnung „${e.id}“ steht in Fassung ${e.fassung} doppelt im Verzeichnis.`);
+    ids.add(e.datei);
     genannt.add(e.datei);
     const o = lies(`ordnungen/${e.datei}`);
     if (o !== undefined) pruefeOrdnung(`ordnungen/${e.datei}`, o, e);
@@ -168,12 +179,14 @@ function pruefeSpielklassen() {
   if (!objekt(v) || v.format !== 1 || !Array.isArray(v.listen) || v.listen.length === 0) return melde(datei, 'erwartet: { "format": 1, "listen": [ … ] }.');
   const genannt = new Set(['verzeichnis.json']);
   for (const e of v.listen) {
-    const gut = objekt(e) && typeof e.kuerzel === 'string' && KUERZEL.test(e.kuerzel) && text(e.verband, 60) && DATUM.test(e.stand ?? '') && e.datei === `${e.kuerzel}.json`;
+    const gut =
+      objekt(e) && typeof e.kuerzel === 'string' && KUERZEL.test(e.kuerzel) && text(e.verband, 60) && DATUM.test(e.stand ?? '') && fassungGut(e.fassung) &&
+      e.datei === dateiname(e.kuerzel, e.fassung);
     if (!gut) {
-      melde(datei, `ungültiger Eintrag ${JSON.stringify(objekt(e) ? e.kuerzel : e)} (die Datei muss wie das Kürzel heißen).`);
+      melde(datei, `ungültiger Eintrag ${JSON.stringify(objekt(e) ? e.kuerzel : e)} (Fassung ab 1; die Datei heißt wie das Kürzel, ab Fassung 2 mit -f2, -f3 …).`);
       continue;
     }
-    if (genannt.has(e.datei)) melde(datei, `Verband „${e.kuerzel}“ steht doppelt im Verzeichnis.`);
+    if (genannt.has(e.datei)) melde(datei, `Verband „${e.kuerzel}“ steht in Fassung ${e.fassung} doppelt im Verzeichnis.`);
     genannt.add(e.datei);
     const l = lies(`spielklassen/${e.datei}`);
     if (l !== undefined) pruefeListe(`spielklassen/${e.datei}`, l, e);

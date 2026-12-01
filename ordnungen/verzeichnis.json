@@ -5,6 +5,7 @@
       "verband": "tfv",
       "verbandName": "Thüringer FV",
       "id": "tfv-2025-07",
+      "fassung": 1,
       "name": "TFV Spesenordnung 2025/26",
       "gueltigAb": "2025-07-01",
       "gueltigBis": "2026-06-30",
@@ -14,6 +15,7 @@
       "verband": "tfv",
       "verbandName": "Thüringer FV",
       "id": "tfv-2026-07",
+      "fassung": 1,
       "name": "TFV Spesenordnung 2026/27",
       "gueltigAb": "2026-07-01",
       "datei": "tfv-2026-07.json"
