@@ -1,0 +1,252 @@
+{
+  "format": 1,
+  "id": "tfv-2026-07",
+  "kuerzel": "tfv",
+  "verband": "Thüringer FV",
+  "herausgeber": "Thüringer Fußball-Verband e. V.",
+  "stand": "2026-07-01",
+  "quellen": [
+    {
+      "dokument": "Spielordnung des TFV",
+      "fassung": "Stand 01.07.2026",
+      "url": "https://www.thueringerfv.de/fileadmin/user_upload/02_Downloads/01_Amtliches/02_Satzung___Ordnungen/02_Spielordnung_01.07.2026.pdf",
+      "fundstelle": "§ 4 Ziff. 1 (S. 46–47), § 22"
+    },
+    {
+      "dokument": "Jugendordnung des TFV",
+      "fassung": "Stand 01.07.2026",
+      "url": "https://www.thueringerfv.de/fileadmin/user_upload/02_Downloads/01_Amtliches/02_Satzung___Ordnungen/04_Jugendordnung_01.07.2026.pdf",
+      "fundstelle": "§ 7 Abs. 1 und 2 (S. 117)"
+    },
+    {
+      "dokument": "Finanzordnung des TFV, Anlage 1 Spesenordnung",
+      "fassung": "Stand 01.07.2026",
+      "fundstelle": "Anlage 1 § 2 Abs. 2 und 3 (Zuordnung der Sätze)"
+    }
+  ],
+  "klassen": [
+    {
+      "id": "tfv-m-verbandsliga",
+      "name": "Verbandsliga",
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-verbandsliga"
+    },
+    {
+      "id": "tfv-m-landesklasse",
+      "name": "Landesklasse",
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-landesklasse"
+    },
+    {
+      "id": "tfv-m-kreisoberliga",
+      "name": "Kreisoberliga",
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-kreisoberliga"
+    },
+    {
+      "id": "tfv-m-kreisliga",
+      "name": "Kreisliga",
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-kreisliga-kreisklasse"
+    },
+    {
+      "id": "tfv-m-kreisklasse",
+      "name": "Kreisklasse",
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-kreisliga-kreisklasse"
+    },
+    {
+      "id": "tfv-ah-landesmeisterschaften",
+      "name": "Landesmeisterschaften",
+      "mannschaftsart": "ALTE_HERREN",
+      "satzId": "ah-landesmeisterschaften"
+    },
+    {
+      "id": "tfv-ah-kreis",
+      "name": "Kreis",
+      "mannschaftsart": "ALTE_HERREN",
+      "satzId": "ah-kreis"
+    },
+    {
+      "id": "tfv-ah-kreis-kleinfeld",
+      "name": "Kreis Kleinfeld",
+      "mannschaftsart": "ALTE_HERREN",
+      "satzId": "ah-kreis-kleinfeld"
+    },
+    {
+      "id": "tfv-f-verbandsliga",
+      "name": "Verbandsliga",
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-verbandsliga-landesklasse"
+    },
+    {
+      "id": "tfv-f-landesklasse",
+      "name": "Landesklasse",
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-verbandsliga-landesklasse"
+    },
+    {
+      "id": "tfv-f-kreisoberliga",
+      "name": "Kreisoberliga",
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-kreisoberliga"
+    },
+    {
+      "id": "tfv-f-kreisliga",
+      "name": "Kreisliga",
+      "mannschaftsart": "FRAUEN"
+    },
+    {
+      "id": "tfv-maedchen-verbandsliga",
+      "name": "Verbandsliga",
+      "mannschaftsart": "MAEDCHEN",
+      "satzId": "juniorinnen"
+    },
+    {
+      "id": "tfv-a-verbandsliga",
+      "name": "Verbandsliga",
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-land-abc"
+    },
+    {
+      "id": "tfv-a-kreisoberliga",
+      "name": "Kreisoberliga",
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-kreis-ab"
+    },
+    {
+      "id": "tfv-a-kreisliga",
+      "name": "Kreisliga",
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-kreis-ab"
+    },
+    {
+      "id": "tfv-a-1-kreisklasse",
+      "name": "1. Kreisklasse",
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-kreis-ab"
+    },
+    {
+      "id": "tfv-b-verbandsliga",
+      "name": "Verbandsliga",
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-land-abc"
+    },
+    {
+      "id": "tfv-b-landesklasse",
+      "name": "Landesklasse",
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-land-abc"
+    },
+    {
+      "id": "tfv-b-kreisoberliga",
+      "name": "Kreisoberliga",
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-kreis-ab"
+    },
+    {
+      "id": "tfv-b-kreisliga",
+      "name": "Kreisliga",
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-kreis-ab"
+    },
+    {
+      "id": "tfv-b-1-kreisklasse",
+      "name": "1. Kreisklasse",
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-kreis-ab"
+    },
+    {
+      "id": "tfv-c-verbandsliga",
+      "name": "Verbandsliga",
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-land-abc"
+    },
+    {
+      "id": "tfv-c-landesklasse",
+      "name": "Landesklasse",
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-land-abc"
+    },
+    {
+      "id": "tfv-c-kreisoberliga",
+      "name": "Kreisoberliga",
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-kreis-c-juenger"
+    },
+    {
+      "id": "tfv-c-kreisliga",
+      "name": "Kreisliga",
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-kreis-c-juenger"
+    },
+    {
+      "id": "tfv-c-1-kreisklasse",
+      "name": "1. Kreisklasse",
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-kreis-c-juenger"
+    },
+    {
+      "id": "tfv-d-talenteliga",
+      "name": "Talenteliga",
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "j-land-d-talente"
+    },
+    {
+      "id": "tfv-d-verbandsliga",
+      "name": "Verbandsliga",
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "j-land-d-talente"
+    },
+    {
+      "id": "tfv-d-kreisoberliga",
+      "name": "Kreisoberliga",
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "j-kreis-c-juenger"
+    },
+    {
+      "id": "tfv-d-kreisliga",
+      "name": "Kreisliga",
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "j-kreis-c-juenger"
+    },
+    {
+      "id": "tfv-d-1-kreisklasse",
+      "name": "1. Kreisklasse",
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "j-kreis-c-juenger"
+    },
+    {
+      "id": "tfv-e-kreisoberliga",
+      "name": "Kreisoberliga",
+      "mannschaftsart": "E_JUNIOREN",
+      "satzId": "j-kreis-c-juenger"
+    },
+    {
+      "id": "tfv-e-kreisliga",
+      "name": "Kreisliga",
+      "mannschaftsart": "E_JUNIOREN",
+      "satzId": "j-kreis-c-juenger"
+    },
+    {
+      "id": "tfv-e-1-kreisklasse",
+      "name": "1. Kreisklasse",
+      "mannschaftsart": "E_JUNIOREN",
+      "satzId": "j-kreis-c-juenger"
+    },
+    {
+      "id": "tfv-landespokal",
+      "name": "Landespokal",
+      "auch": [
+        "Thüringen-Pokal",
+        "Thüringenpokal"
+      ],
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "tfv-kreispokal",
+      "name": "Kreispokal",
+      "wettbewerb": "POKALSPIEL"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "listen": [
+    {
+      "kuerzel": "tfv",
+      "verband": "Thüringer FV",
+      "stand": "2026-07-01",
+      "datei": "tfv.json"
+    }
+  ]
+}
