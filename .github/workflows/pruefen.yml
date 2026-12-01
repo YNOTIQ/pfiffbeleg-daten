@@ -16,5 +16,23 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
       - name: Dateien prüfen
         run: node pruefen.mjs
+      # Veröffentlichte Dateien ändern sich nie: Ein Pull Request darf Ordnungen und Spielklassen nur hinzufügen.
+      # Ändern darf er allein die beiden Verzeichnisse. Eine Berichtigung kommt als neue Datei mit der nächsten Fassung.
+      - name: Veröffentlichte Dateien bleiben unverändert
+        if: github.event_name == 'pull_request'
+        env:
+          BASIS: ${{ github.base_ref }}
+        run: |
+          geaendert=$(git diff --name-status "origin/$BASIS...HEAD" -- ordnungen spielklassen \
+            | grep -v -E '^A[[:space:]]' \
+            | grep -v -E '[[:space:]](ordnungen|spielklassen)/verzeichnis\.json$' || true)
+          if [ -n "$geaendert" ]; then
+            echo "Diese veröffentlichten Dateien würden geändert, umbenannt oder gelöscht:"
+            echo "$geaendert"
+            echo "Veröffentlichte Dateien bleiben, wie sie sind. Bitte eine neue Datei mit der nächsten Fassung anlegen."
+            exit 1
+          fi
+          echo "Keine veröffentlichte Datei wurde verändert."
