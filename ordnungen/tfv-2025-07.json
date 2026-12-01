@@ -1,0 +1,302 @@
+{
+  "format": 1,
+  "id": "tfv-2025-07",
+  "name": "TFV Spesenordnung 2025/26",
+  "herausgeber": "Thüringer Fußball-Verband e. V.",
+  "gueltigAb": "2025-07-01",
+  "quelle": {
+    "dokument": "Finanzordnung des TFV, Anlage 1 Spesenordnung (Stand 01.07.2026), zurückgerechnet um die Anträge 74 und 75/2025-28",
+    "fassung": "gültig 01.07.2025 bis 30.06.2026",
+    "url": "https://www.thueringerfv.de/fileadmin/user_upload/02_Downloads/01_Amtliches/03_Ordnungsaenderungen_2025-2028/75_FO_Anlage1__2__5__SRA.pdf",
+    "fundstelle": "Anlage 1 §§ 2–3; Anträge 74/2025-28 (§ 2 Abs. 4) und 75/2025-28 (§ 2 Abs. 5)"
+  },
+  "saetze": [
+    {
+      "id": "m-verbandsliga",
+      "gruppe": "Männer/Alte Herren",
+      "bezeichnung": "Verbandsliga",
+      "betraege": {
+        "SR": 5000,
+        "SRA": 4000
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "m-landesklasse",
+      "gruppe": "Männer/Alte Herren",
+      "bezeichnung": "Landesklasse",
+      "betraege": {
+        "SR": 4000,
+        "SRA": 3000
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "ah-landesmeisterschaften",
+      "gruppe": "Männer/Alte Herren",
+      "bezeichnung": "Landesmeisterschaften Alte Herren",
+      "betraege": {
+        "SR": 4000,
+        "SRA": 3000
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "m-kreisoberliga",
+      "gruppe": "Männer/Alte Herren",
+      "bezeichnung": "Kreisoberliga",
+      "betraege": {
+        "SR": 3000,
+        "SRA": 2500
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "m-kreisliga-kreisklasse",
+      "gruppe": "Männer/Alte Herren",
+      "bezeichnung": "Kreisliga / Kreisklasse",
+      "betraege": {
+        "SR": 2500,
+        "SRA": 2300
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "ah-kreis",
+      "gruppe": "Männer/Alte Herren",
+      "bezeichnung": "Kreis Alte Herren",
+      "betraege": {
+        "SR": 2500,
+        "SRA": 2300
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "ah-kreis-kleinfeld",
+      "gruppe": "Männer/Alte Herren",
+      "bezeichnung": "Kreis Kleinfeld Alte Herren",
+      "betraege": {
+        "SR": 2000
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "f-verbandsliga-landesklasse",
+      "gruppe": "Frauen/Juniorinnen",
+      "bezeichnung": "Verbandsliga/Landesklasse",
+      "betraege": {
+        "SR": 2500,
+        "SRA": 2000
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "f-kreisoberliga",
+      "gruppe": "Frauen/Juniorinnen",
+      "bezeichnung": "Kreisoberliga",
+      "betraege": {
+        "SR": 2000
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "juniorinnen",
+      "gruppe": "Frauen/Juniorinnen",
+      "bezeichnung": "Juniorinnen in allen Spiel- und Altersklassen",
+      "betraege": {
+        "SR": 2000
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "j-land-abc",
+      "gruppe": "Junioren",
+      "bezeichnung": "Landesebene A-, B-, C-Junioren",
+      "betraege": {
+        "SR": 2500,
+        "SRA": 2000
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "j-land-d-talente",
+      "gruppe": "Junioren",
+      "bezeichnung": "Landesebene D-Junioren und Talenteliga",
+      "betraege": {
+        "SR": 2000
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "j-land-kleinfeld",
+      "gruppe": "Junioren",
+      "bezeichnung": "Landesebene (Kleinfeld)",
+      "betraege": {
+        "SR": 2000
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "j-kreis-ab",
+      "gruppe": "Junioren",
+      "bezeichnung": "Kreisebene A-, B-Junioren",
+      "betraege": {
+        "SR": 2300,
+        "SRA": 1800
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "j-kreis-c-juenger",
+      "gruppe": "Junioren",
+      "bezeichnung": "Kreisebene C-Junioren und jünger",
+      "betraege": {
+        "SR": 2000,
+        "SRA": 1500
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 2; gilt nach Abs. 3 und 4 auch für Kreispokal, Pokal Frauen/Nachwuchs und übrige Freundschaftsspiele"
+    },
+    {
+      "id": "pokal-3liga-gegen-3liga",
+      "gruppe": "Pokal Männer",
+      "bezeichnung": "3. Liga gegen 3. Liga",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 40000,
+        "SRA": 20000
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 3 a); vierter Offizieller wie SRA"
+    },
+    {
+      "id": "pokal-3liga",
+      "gruppe": "Pokal Männer",
+      "bezeichnung": "unter Beteiligung 3. Liga",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 20000,
+        "SRA": 10000
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 3"
+    },
+    {
+      "id": "pokal-regionalliga",
+      "gruppe": "Pokal Männer",
+      "bezeichnung": "unter Beteiligung Regionalliga",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 12500,
+        "SRA": 7500
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 3"
+    },
+    {
+      "id": "pokal-oberliga",
+      "gruppe": "Pokal Männer",
+      "bezeichnung": "unter Beteiligung Oberliga",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 7500,
+        "SRA": 5000
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 3"
+    },
+    {
+      "id": "fs-oberliga-m",
+      "gruppe": "Freundschaftsspiele",
+      "bezeichnung": "Gastgeber Oberliga Männer",
+      "wettbewerbe": [
+        "FREUNDSCHAFTSSPIEL"
+      ],
+      "betraege": {
+        "SR": 7000,
+        "SRA": 4500
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 4"
+    },
+    {
+      "id": "fs-regionalliga-f",
+      "gruppe": "Freundschaftsspiele",
+      "bezeichnung": "Gastgeber Regionalliga Frauen",
+      "wettbewerbe": [
+        "FREUNDSCHAFTSSPIEL"
+      ],
+      "betraege": {
+        "SR": 4000,
+        "SRA": 2500
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 4"
+    },
+    {
+      "id": "fs-regionalliga-a",
+      "gruppe": "Freundschaftsspiele",
+      "bezeichnung": "Gastgeber Regionalliga A-Junioren",
+      "wettbewerbe": [
+        "FREUNDSCHAFTSSPIEL"
+      ],
+      "betraege": {
+        "SR": 4000,
+        "SRA": 2500
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 4"
+    },
+    {
+      "id": "fs-regionalliga-bc",
+      "gruppe": "Freundschaftsspiele",
+      "bezeichnung": "Gastgeber Regionalliga B-/C-Junioren",
+      "wettbewerbe": [
+        "FREUNDSCHAFTSSPIEL"
+      ],
+      "betraege": {
+        "SR": 3000,
+        "SRA": 2500
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 4"
+    },
+    {
+      "id": "pate-kreis",
+      "gruppe": "Paten und Beobachter",
+      "bezeichnung": "SR-Pate, alle Kreisspielklassen",
+      "betraege": {
+        "PATE": 1000
+      },
+      "hinweis": "Anl. 1 § 2 Abs. 5 (bis 30.06.2026: 10,00 €)"
+    },
+    {
+      "id": "beobachter-land",
+      "gruppe": "Paten und Beobachter",
+      "bezeichnung": "SR-Beobachter, Spiele auf Landesebene",
+      "betraege": {
+        "BEOBACHTER": 4000
+      },
+      "hinweis": "Anl. 1 § 3 Abs. 1"
+    },
+    {
+      "id": "beobachter-kreis",
+      "gruppe": "Paten und Beobachter",
+      "bezeichnung": "SR-Beobachter, Spiele auf Kreisebene",
+      "betraege": {
+        "BEOBACHTER": 3000
+      },
+      "hinweis": "Anl. 1 § 3 Abs. 1"
+    }
+  ],
+  "fahrtkosten": {
+    "jeKm": {
+      "PKW": 30,
+      "MOTORRAD": 13
+    }
+  },
+  "regeln": {
+    "spielausfallProzent": 50,
+    "vierterWie": "SRA"
+  },
+  "gueltigBis": "2026-06-30"
+}

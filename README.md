@@ -1,6 +1,6 @@
 # Pfiffbeleg-Daten
 
-Öffentliche Daten für die App Pfiffbeleg (Spesenquittungen für Schiedsrichter). Die App lädt von hier auf Knopfdruck die Spielklassen eines Landesverbands, unter Einstellungen → Spielklassen. Dabei wird nur die Datei abgerufen, die App sendet keine Daten.
+Öffentliche Daten für die App Pfiffbeleg (Spesenquittungen für Schiedsrichter). Die App lädt von hier auf Knopfdruck die Spielklassen und die Spesenordnungen eines Landesverbands, unter Einstellungen → Spielklassen und Einstellungen → Spesensätze. Dabei wird nur die Datei abgerufen, die App sendet keine Daten.
 
 ## Inhalt
 
@@ -8,6 +8,9 @@
 |---|---|
 | `spielklassen/verzeichnis.json` | Welche Landesverbände es gibt, mit Stand und Dateiname |
 | `spielklassen/tfv.json` | Spielklassen des Thüringer Fußball-Verbands, Stand 01.07.2026 |
+| `ordnungen/verzeichnis.json` | Welche Spesenordnungen es gibt, mit Verband, Gültigkeit und Dateiname |
+| `ordnungen/tfv-2026-07.json` | Spesenordnung des TFV, gültig ab 01.07.2026 |
+| `ordnungen/tfv-2025-07.json` | Spesenordnung des TFV für die Saison 2025/26 |
 
 ## Aufbau einer Liste
 
@@ -20,13 +23,20 @@ Eine Liste hat `format`, `id`, `kuerzel`, `verband`, `herausgeber`, `stand`, `qu
 - `satzId`: Zeile der Spesenordnung, nach der dort abgerechnet wird
 - `auch`: weitere Schreibweisen, unter denen sie in Ansetzungen vorkommt
 
-Die App prüft jede geladene Liste, bevor sie etwas übernimmt, und lehnt sie als Ganzes ab, wenn etwas nicht passt. Beträge stehen nicht in diesen Dateien. Sie kommen aus der Spesenordnung, die in der App hinterlegt ist.
+Die App prüft jede geladene Liste, bevor sie etwas übernimmt, und lehnt sie als Ganzes ab, wenn etwas nicht passt.
 
-## Quellen der TFV-Liste
+## Aufbau einer Spesenordnung
+
+Eine Ordnung hat `format`, `id`, `name`, `herausgeber`, `gueltigAb`, optional `gueltigBis`, `quelle`, `saetze`, `fahrtkosten` und optional `regeln`. Jeder Satz hat eine `id`, eine `bezeichnung`, optional eine `gruppe`, die Spielarten, für die er gilt (`wettbewerbe`), und die Beträge je Funktion in ganzen Cent (`betraege`: `SR`, `SRA`, `VIERTER`, `PATE`, `BEOBACHTER`). `fahrtkosten.jeKm` nennt den Satz je Kilometer in Cent.
+
+Die App prüft auch jede Ordnung und zeigt vor dem Übernehmen, was sich gegenüber dem Stand auf dem Handy ändert. Übernommen wird erst nach Bestätigung.
+
+## Quellen der TFV-Daten
 
 - Spielordnung des TFV, Stand 01.07.2026, § 4 Ziff. 1 und § 22
 - Jugendordnung des TFV, Stand 01.07.2026, § 7 Abs. 1 und 2
-- Finanzordnung des TFV, Anlage 1 Spesenordnung, Stand 01.07.2026, § 2 Abs. 2 und 3 (Zuordnung der Sätze)
+- Finanzordnung des TFV, Anlage 1 Spesenordnung, Stand 01.07.2026, §§ 2 und 3 sowie § 10 Abs. 1 (Sätze und Fahrtkosten)
+- Die Ordnung für 2025/26 ist aus der Fassung vom 01.07.2026 zurückgerechnet, um die Änderungsanträge 74 und 75/2025-28 des TFV. Das steht auch in ihrer Quellenangabe.
 
 Das ist kein Angebot des Thüringer Fußball-Verbands. Maßgeblich sind die Ordnungen des Verbands.
 

@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "ordnungen": [
+    {
+      "verband": "tfv",
+      "verbandName": "Thüringer FV",
+      "id": "tfv-2025-07",
+      "name": "TFV Spesenordnung 2025/26",
+      "gueltigAb": "2025-07-01",
+      "gueltigBis": "2026-06-30",
+      "datei": "tfv-2025-07.json"
+    },
+    {
+      "verband": "tfv",
+      "verbandName": "Thüringer FV",
+      "id": "tfv-2026-07",
+      "name": "TFV Spesenordnung 2026/27",
+      "gueltigAb": "2026-07-01",
+      "datei": "tfv-2026-07.json"
+    }
+  ]
+}
