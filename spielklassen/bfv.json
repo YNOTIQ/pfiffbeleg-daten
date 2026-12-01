@@ -1,0 +1,465 @@
+{
+  "format": 1,
+  "id": "bfv-2026-07",
+  "kuerzel": "bfv",
+  "verband": "Bayerischer Fußball-Verband",
+  "herausgeber": "Bayerischer Fußball-Verband e. V.",
+  "stand": "2026-07-01",
+  "quellen": [
+    {
+      "dokument": "Spielordnung des BFV",
+      "fassung": "ab 06.07.2026",
+      "url": "https://www.bfv.de/binaries/content/assets/inhalt/der-bfv/satzung-richtlinien-amtliches/ordnungen/spielordnung-ab-06.07.2026.pdf",
+      "fundstelle": "§ 5 (S. 8), § 7 Nr. 5, § 12 Nr. 4.2, § 21 Nr. 1 (S. 27), § 68 (S. 99–100)"
+    },
+    {
+      "dokument": "Frauen- und Mädchenordnung des BFV",
+      "fassung": "ab 01.07.2026 bzw. 16.07.2026 (Juniorinnen)",
+      "url": "https://www.bfv.de/binaries/content/assets/inhalt/der-bfv/satzung-richtlinien-amtliches/ordnungen/frauen--und-madchenordnung-ab-01.07.2026-bzw.-16.07.2026.pdf",
+      "fundstelle": "§ 12 Abs. 1 und 3 (S. 16–17), § 13 Abs. 3, § 30 (S. 34)"
+    },
+    {
+      "dokument": "Jugendordnung des BFV",
+      "fassung": "ab 16.07.2026",
+      "url": "https://www.bfv.de/binaries/content/assets/inhalt/der-bfv/satzung-richtlinien-amtliches/ordnungen/jugendordnung-ab-16.07.2026.pdf",
+      "fundstelle": "§ 6 Abs. 2 (S. 9–10), § 9 Abs. 1 und 3 (S. 17–20), § 51 (S. 70)"
+    },
+    {
+      "dokument": "Anlage zur Schiedsrichterordnung des BFV",
+      "fassung": "Stand 01.07.2026 bzw. 16.07.2026 (Kleinfeld)",
+      "url": "https://www.bfv.de/binaries/content/assets/inhalt/der-bfv/satzung-richtlinien-amtliches/ordnungen/anlage-zur-schiedsrichterordnung-ab-01.07.2026-bzw.-16.07.2026.pdf",
+      "fundstelle": "Teil A Abs. 1–4 (Zuordnung der Sätze), Teil C Abs. 1 (Pokal)"
+    },
+    {
+      "dokument": "Saisonkarte 2026/27 des Verbands-Schiedsrichter-Ausschusses",
+      "fassung": "Saison 2026/27",
+      "fundstelle": "Spesenordnung (Schreibweisen „U19 Bayernliga“ usw.)"
+    }
+  ],
+  "klassen": [
+    {
+      "id": "bfv-m-regionalliga",
+      "name": "Regionalliga Bayern",
+      "auch": [
+        "Regionalliga"
+      ],
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-regionalliga"
+    },
+    {
+      "id": "bfv-m-bayernliga",
+      "name": "Bayernliga",
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-bayernliga"
+    },
+    {
+      "id": "bfv-m-landesliga",
+      "name": "Landesliga",
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-landesliga"
+    },
+    {
+      "id": "bfv-m-bezirksliga",
+      "name": "Bezirksliga",
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-bezirksliga"
+    },
+    {
+      "id": "bfv-m-kreisliga",
+      "name": "Kreisliga",
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-kreisliga"
+    },
+    {
+      "id": "bfv-m-kreisklasse",
+      "name": "Kreisklasse",
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-kreisklasse-a-klasse"
+    },
+    {
+      "id": "bfv-m-a-klasse",
+      "name": "A-Klasse",
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-kreisklasse-a-klasse"
+    },
+    {
+      "id": "bfv-m-b-klasse",
+      "name": "B-Klasse",
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-b-c-klasse"
+    },
+    {
+      "id": "bfv-m-c-klasse",
+      "name": "C-Klasse",
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-b-c-klasse"
+    },
+    {
+      "id": "bfv-m-reserve",
+      "name": "Reservespielbetrieb",
+      "auch": [
+        "Reserven"
+      ],
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-sonstige"
+    },
+    {
+      "id": "bfv-m-freizeit",
+      "name": "Freizeitfußball",
+      "mannschaftsart": "MAENNER",
+      "satzId": "m-sonstige"
+    },
+    {
+      "id": "bfv-ah-ue32",
+      "name": "Ü32",
+      "mannschaftsart": "ALTE_HERREN",
+      "satzId": "m-sonstige"
+    },
+    {
+      "id": "bfv-ah-ue40",
+      "name": "Ü40",
+      "mannschaftsart": "ALTE_HERREN",
+      "satzId": "m-sonstige"
+    },
+    {
+      "id": "bfv-ah-ue45",
+      "name": "Ü45",
+      "mannschaftsart": "ALTE_HERREN",
+      "satzId": "m-sonstige"
+    },
+    {
+      "id": "bfv-ah-ue50",
+      "name": "Ü50",
+      "mannschaftsart": "ALTE_HERREN",
+      "satzId": "m-sonstige"
+    },
+    {
+      "id": "bfv-ah-ue60",
+      "name": "Ü60",
+      "mannschaftsart": "ALTE_HERREN",
+      "satzId": "m-sonstige"
+    },
+    {
+      "id": "bfv-ah-ue70",
+      "name": "Ü70",
+      "mannschaftsart": "ALTE_HERREN",
+      "satzId": "m-sonstige"
+    },
+    {
+      "id": "bfv-f-bayernliga",
+      "name": "Bayernliga",
+      "auch": [
+        "Frauen-Bayernliga"
+      ],
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-bayernliga"
+    },
+    {
+      "id": "bfv-f-landesliga",
+      "name": "Landesliga",
+      "auch": [
+        "Frauen-Landesliga"
+      ],
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-landesliga"
+    },
+    {
+      "id": "bfv-f-bezirksoberliga",
+      "name": "Bezirksoberliga",
+      "auch": [
+        "Frauen-Bezirksoberliga"
+      ],
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-bezirksoberliga"
+    },
+    {
+      "id": "bfv-f-bezirksliga",
+      "name": "Bezirksliga",
+      "auch": [
+        "Frauen-Bezirksliga"
+      ],
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-bezirksliga"
+    },
+    {
+      "id": "bfv-f-kreisliga",
+      "name": "Kreisliga",
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-sonstige"
+    },
+    {
+      "id": "bfv-f-kreisklasse",
+      "name": "Kreisklasse",
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-sonstige"
+    },
+    {
+      "id": "bfv-f-a-klasse",
+      "name": "A-Klasse",
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-sonstige"
+    },
+    {
+      "id": "bfv-f-freizeit",
+      "name": "Freizeitfußball",
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-sonstige"
+    },
+    {
+      "id": "bfv-maedchen-bayernliga",
+      "name": "Bayernliga",
+      "auch": [
+        "B-Juniorinnen-Bayernliga",
+        "U17 Bayernliga"
+      ],
+      "mannschaftsart": "MAEDCHEN",
+      "satzId": "jw-b-bayernliga"
+    },
+    {
+      "id": "bfv-maedchen-landesliga",
+      "name": "Landesliga",
+      "auch": [
+        "B-Juniorinnen Landesliga",
+        "U17 Landesliga"
+      ],
+      "mannschaftsart": "MAEDCHEN",
+      "satzId": "jw-b-landesliga"
+    },
+    {
+      "id": "bfv-maedchen-bezirksoberliga",
+      "name": "Bezirksoberliga",
+      "mannschaftsart": "MAEDCHEN"
+    },
+    {
+      "id": "bfv-maedchen-bezirksliga",
+      "name": "Bezirksliga",
+      "mannschaftsart": "MAEDCHEN"
+    },
+    {
+      "id": "bfv-maedchen-kreisliga",
+      "name": "Kreisliga",
+      "mannschaftsart": "MAEDCHEN"
+    },
+    {
+      "id": "bfv-maedchen-gruppe",
+      "name": "Gruppe",
+      "mannschaftsart": "MAEDCHEN"
+    },
+    {
+      "id": "bfv-maedchen-kleinfeld",
+      "name": "Kleinfeld",
+      "mannschaftsart": "MAEDCHEN"
+    },
+    {
+      "id": "bfv-a-bayernliga",
+      "name": "Bayernliga",
+      "auch": [
+        "A-Junioren-Bayernliga",
+        "U19 Bayernliga"
+      ],
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-a-bayernliga"
+    },
+    {
+      "id": "bfv-a-landesliga",
+      "name": "Landesliga",
+      "auch": [
+        "A-Junioren-Landesliga",
+        "U19 Landesliga"
+      ],
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-a-landesliga"
+    },
+    {
+      "id": "bfv-a-bezirksoberliga",
+      "name": "Bezirksoberliga",
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-ab-bezirksoberliga"
+    },
+    {
+      "id": "bfv-a-bezirksliga",
+      "name": "Bezirksliga",
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-ab-bezirksoberliga"
+    },
+    {
+      "id": "bfv-a-kreisliga",
+      "name": "Kreisliga",
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-ab-kreisliga"
+    },
+    {
+      "id": "bfv-a-kreisklasse",
+      "name": "Kreisklasse",
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-ab-sonstige"
+    },
+    {
+      "id": "bfv-a-gruppe",
+      "name": "Gruppe",
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-ab-sonstige"
+    },
+    {
+      "id": "bfv-b-bayernliga",
+      "name": "Bayernliga",
+      "auch": [
+        "B-Junioren-Bayernliga",
+        "U17 Bayernliga"
+      ],
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-b-bayernliga"
+    },
+    {
+      "id": "bfv-b-landesliga",
+      "name": "Landesliga",
+      "auch": [
+        "B-Junioren Landesliga",
+        "U17 Landesliga"
+      ],
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-b-landesliga"
+    },
+    {
+      "id": "bfv-b-bezirksoberliga",
+      "name": "Bezirksoberliga",
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-ab-bezirksoberliga"
+    },
+    {
+      "id": "bfv-b-bezirksliga",
+      "name": "Bezirksliga",
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-ab-bezirksoberliga"
+    },
+    {
+      "id": "bfv-b-kreisliga",
+      "name": "Kreisliga",
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-ab-kreisliga"
+    },
+    {
+      "id": "bfv-b-kreisklasse",
+      "name": "Kreisklasse",
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-ab-sonstige"
+    },
+    {
+      "id": "bfv-b-gruppe",
+      "name": "Gruppe",
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-ab-sonstige"
+    },
+    {
+      "id": "bfv-c-bayernliga",
+      "name": "Bayernliga",
+      "auch": [
+        "C-Junioren-Bayernliga",
+        "U15 Bayernliga"
+      ],
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-c-bayernliga"
+    },
+    {
+      "id": "bfv-c-bezirksoberliga",
+      "name": "Bezirksoberliga",
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-cd-bezirksoberliga"
+    },
+    {
+      "id": "bfv-c-bezirksliga",
+      "name": "Bezirksliga",
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-cd-bezirksoberliga"
+    },
+    {
+      "id": "bfv-c-kreisliga",
+      "name": "Kreisliga",
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-cd-kreisliga"
+    },
+    {
+      "id": "bfv-c-kreisklasse",
+      "name": "Kreisklasse",
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-cde-sonstige"
+    },
+    {
+      "id": "bfv-c-gruppe",
+      "name": "Gruppe",
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-cde-sonstige"
+    },
+    {
+      "id": "bfv-d-bezirksoberliga",
+      "name": "Bezirksoberliga",
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "j-cd-bezirksoberliga"
+    },
+    {
+      "id": "bfv-d-bezirksliga",
+      "name": "Bezirksliga",
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "j-cd-bezirksoberliga"
+    },
+    {
+      "id": "bfv-d-kreisliga",
+      "name": "Kreisliga",
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "j-cd-kreisliga"
+    },
+    {
+      "id": "bfv-d-kreisklasse",
+      "name": "Kreisklasse",
+      "mannschaftsart": "D_JUNIOREN"
+    },
+    {
+      "id": "bfv-d-gruppe",
+      "name": "Gruppe",
+      "mannschaftsart": "D_JUNIOREN"
+    },
+    {
+      "id": "bfv-e-minifussball",
+      "name": "Minifußball",
+      "auch": [
+        "Fußball 5"
+      ],
+      "mannschaftsart": "E_JUNIOREN",
+      "satzId": "j-cde-kleinfeld"
+    },
+    {
+      "id": "bfv-toto-pokal",
+      "name": "Toto-Pokal",
+      "auch": [
+        "BFV-Toto-Pokal",
+        "Verbands-Pokal"
+      ],
+      "mannschaftsart": "MAENNER",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "bfv-f-verbandspokal",
+      "name": "Verbands-Pokal",
+      "auch": [
+        "BFV-Pokal"
+      ],
+      "mannschaftsart": "FRAUEN",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "bfv-junioren-verbandspokal",
+      "name": "Junioren-Verbandspokal",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "bfv-bezirkspokal",
+      "name": "Bezirkspokal",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "bfv-kreispokal",
+      "name": "Kreispokal",
+      "wettbewerb": "POKALSPIEL"
+    }
+  ]
+}

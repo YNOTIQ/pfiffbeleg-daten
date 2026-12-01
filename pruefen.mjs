@@ -19,6 +19,8 @@ const FUNKTIONEN = ['SR', 'SRA', 'VIERTER', 'PATE', 'BEOBACHTER'];
 const VERKEHRSMITTEL = ['PKW', 'MOTORRAD'];
 const MAX_PAUSCHALE = 100_000; // 1.000,00 € in Cent
 const MAX_JE_KM = 200; // 2,00 € in Cent
+/** Regeln, die eine Ordnung in „braucht“ nennen muss, wenn sie sie verwendet (ADR-011 im App-Repo). */
+const MERKMALE = ['jeKmMitGespann', 'hoechstKm'];
 
 const fassungGut = (w) => Number.isInteger(w) && w >= 1 && w <= 999;
 /** Dateiname aus Kennung und Fassung: erste Fassung ohne Zusatz, danach -f2, -f3 … */
@@ -85,6 +87,15 @@ function pruefeOrdnung(datei, o, eintrag) {
     if (s.wettbewerbe !== undefined && !(Array.isArray(s.wettbewerbe) && s.wettbewerbe.length > 0 && s.wettbewerbe.every((w) => WETTBEWERBE.includes(w)))) {
       melde(datei, `${wo}: unbekannte Spielart.`);
     }
+    if (s.hoechstKm !== undefined) {
+      if (!objekt(s.hoechstKm)) melde(datei, `${wo}: „hoechstKm“ ist kein Objekt.`);
+      else
+        for (const [funktion, km] of Object.entries(s.hoechstKm)) {
+          if (!FUNKTIONEN.includes(funktion)) melde(datei, `${wo}: unbekannte Funktion „${funktion}“ bei den Höchst-Kilometern.`);
+          if (!(Number.isInteger(km) && km >= 1 && km <= 2000)) melde(datei, `${wo}: Höchst-Kilometer ${funktion} sind keine ganze Zahl zwischen 1 und 2000.`);
+        }
+    }
+    if (s.hoechstsatz !== undefined && typeof s.hoechstsatz !== 'boolean') melde(datei, `${wo}: „hoechstsatz“ ist kein Wahrheitswert.`);
   }
   if (!objekt(o.fahrtkosten) || !objekt(o.fahrtkosten.jeKm)) melde(datei, '„fahrtkosten.jeKm“ fehlt.');
   else {
@@ -92,7 +103,24 @@ function pruefeOrdnung(datei, o, eintrag) {
       if (!VERKEHRSMITTEL.includes(mittel)) melde(datei, `unbekanntes Verkehrsmittel „${mittel}“.`);
       if (!cent(betrag, MAX_JE_KM)) melde(datei, `Kilometersatz ${mittel} ist kein Betrag in ganzen Cent zwischen 0 und ${MAX_JE_KM}.`);
     }
+    if (o.fahrtkosten.jeKmMitGespann !== undefined) {
+      if (!objekt(o.fahrtkosten.jeKmMitGespann)) melde(datei, '„fahrtkosten.jeKmMitGespann“ ist kein Objekt.');
+      else
+        for (const [mittel, betrag] of Object.entries(o.fahrtkosten.jeKmMitGespann)) {
+          if (!VERKEHRSMITTEL.includes(mittel)) melde(datei, `unbekanntes Verkehrsmittel „${mittel}“ beim Satz für das Gespann.`);
+          if (!cent(betrag, MAX_JE_KM)) melde(datei, `Satz für das Gespann ${mittel} ist kein Betrag in ganzen Cent zwischen 0 und ${MAX_JE_KM}.`);
+        }
+    }
   }
+  // Wer eine Regel verwendet, nennt sie in „braucht“; sonst rechnete eine ältere App still falsch.
+  const braucht = o.braucht ?? [];
+  if (!Array.isArray(braucht) || braucht.some((m) => !MERKMALE.includes(m))) melde(datei, `„braucht“ nennt unbekannte Merkmale (bekannt: ${MERKMALE.join(', ')}).`);
+  else {
+    if (objekt(o.fahrtkosten) && o.fahrtkosten.jeKmMitGespann !== undefined && !braucht.includes('jeKmMitGespann')) melde(datei, 'Satz für das Gespann ohne „jeKmMitGespann“ in „braucht“.');
+    if (Array.isArray(o.saetze) && o.saetze.some((s) => objekt(s) && s.hoechstKm !== undefined) && !braucht.includes('hoechstKm')) melde(datei, 'Höchst-Kilometer ohne „hoechstKm“ in „braucht“.');
+  }
+  // Die Kennung beginnt mit dem Kürzel des Verbands; daran erkennt die App, zu welchem Verband sie gehört.
+  if (typeof o.id === 'string' && !o.id.startsWith(`${eintrag.verband}-`)) melde(datei, `Kennung „${o.id}“ beginnt nicht mit „${eintrag.verband}-“.`);
   if (o.regeln !== undefined) {
     if (!objekt(o.regeln)) melde(datei, '„regeln“ ist kein Objekt.');
     else {
@@ -156,6 +184,7 @@ function pruefeListe(datei, l, eintrag) {
     }
     if (ids.has(k.id)) melde(datei, `${wo}: Kennung doppelt.`);
     ids.add(k.id);
+    if (!k.id.startsWith(`${eintrag.kuerzel}-`)) melde(datei, `${wo}: Die Kennung beginnt nicht mit „${eintrag.kuerzel}-“.`);
     if (!text(k.name, 60)) melde(datei, `${wo}: Name fehlt oder ist zu lang.`);
     if (k.mannschaftsart !== undefined && !MANNSCHAFTSARTEN.includes(k.mannschaftsart)) melde(datei, `${wo}: unbekannte Mannschaftsart.`);
     if (k.wettbewerb !== undefined && !WETTBEWERBE.includes(k.wettbewerb)) melde(datei, `${wo}: unbekannte Spielart.`);

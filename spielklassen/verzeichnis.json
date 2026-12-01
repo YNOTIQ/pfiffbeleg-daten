@@ -7,6 +7,20 @@
       "stand": "2026-07-01",
       "fassung": 1,
       "datei": "tfv.json"
+    },
+    {
+      "kuerzel": "fsa",
+      "verband": "Fußballverband Sachsen-Anhalt",
+      "stand": "2026-07-01",
+      "fassung": 1,
+      "datei": "fsa.json"
+    },
+    {
+      "kuerzel": "bfv",
+      "verband": "Bayerischer Fußball-Verband",
+      "stand": "2026-07-01",
+      "fassung": 1,
+      "datei": "bfv.json"
     }
   ]
 }

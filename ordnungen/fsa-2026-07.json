@@ -1,0 +1,681 @@
+{
+  "format": 1,
+  "id": "fsa-2026-07",
+  "name": "FSA Spesenordnung 2026/27",
+  "herausgeber": "Fußballverband Sachsen-Anhalt e. V.",
+  "gueltigAb": "2026-07-01",
+  "quelle": {
+    "dokument": "Finanz- und Wirtschaftsordnung des FSA",
+    "fassung": "Stand 01.07.2026",
+    "url": "https://fsa-online.de/api/media/file/2026-07-01_Finanz_und_Wirtschaftsordnung%20FSA.pdf",
+    "fundstelle": "§ 14 Abs. 2 a)–k) und Ziff. (1), (3) (S. 14–18), § 12 Abs. 2 (S. 12)"
+  },
+  "saetze": [
+    {
+      "id": "h-verbandsliga",
+      "gruppe": "Herren",
+      "bezeichnung": "Verbandsliga",
+      "betraege": {
+        "SR": 6500,
+        "SRA": 5000
+      },
+      "hinweis": "FWO § 14 Abs. 2 a), S. 14"
+    },
+    {
+      "id": "h-landesliga",
+      "gruppe": "Herren",
+      "bezeichnung": "Landesliga",
+      "betraege": {
+        "SR": 5000,
+        "SRA": 4000
+      },
+      "hinweis": "FWO § 14 Abs. 2 a), S. 14"
+    },
+    {
+      "id": "h-landesklasse",
+      "gruppe": "Herren",
+      "bezeichnung": "Landesklasse",
+      "betraege": {
+        "SR": 4000,
+        "SRA": 3000
+      },
+      "hinweis": "FWO § 14 Abs. 2 a), S. 14"
+    },
+    {
+      "id": "h-kleinfeld-land",
+      "gruppe": "Herren",
+      "bezeichnung": "Kleinfeld (Landesebene)",
+      "betraege": {
+        "SR": 2500
+      },
+      "hinweis": "FWO § 14 Abs. 2 a), S. 14"
+    },
+    {
+      "id": "h-kreis",
+      "gruppe": "Herren",
+      "bezeichnung": "Kreisebene",
+      "betraege": {
+        "SR": 3500,
+        "SRA": 3000
+      },
+      "hoechstsatz": true,
+      "hinweis": "FWO § 14 Abs. 2 a), S. 14; Höchstsatz; eine weitere Staffelung erfolgt in Verantwortung der KFV/SFV"
+    },
+    {
+      "id": "f-verbandsliga",
+      "gruppe": "Frauen",
+      "bezeichnung": "Verbandsliga",
+      "betraege": {
+        "SR": 5000,
+        "SRA": 3000
+      },
+      "hinweis": "FWO § 14 Abs. 2 b), S. 14"
+    },
+    {
+      "id": "f-landesliga",
+      "gruppe": "Frauen",
+      "bezeichnung": "Landesliga",
+      "betraege": {
+        "SR": 3000,
+        "SRA": 2500
+      },
+      "hinweis": "FWO § 14 Abs. 2 b), S. 14"
+    },
+    {
+      "id": "f-regionalklasse",
+      "gruppe": "Frauen",
+      "bezeichnung": "Regionalklasse",
+      "betraege": {
+        "SR": 2500
+      },
+      "hinweis": "FWO § 14 Abs. 2 b), S. 14"
+    },
+    {
+      "id": "j-a-verbandsliga",
+      "gruppe": "Nachwuchs (Junioren)",
+      "bezeichnung": "Verbandsliga A-Junioren",
+      "betraege": {
+        "SR": 3000,
+        "SRA": 2500
+      },
+      "hinweis": "FWO § 14 Abs. 2 c), S. 14"
+    },
+    {
+      "id": "j-b-verbandsliga",
+      "gruppe": "Nachwuchs (Junioren)",
+      "bezeichnung": "Verbandsliga B-Junioren",
+      "betraege": {
+        "SR": 3000,
+        "SRA": 2500
+      },
+      "hinweis": "FWO § 14 Abs. 2 c), S. 14"
+    },
+    {
+      "id": "j-c-verbandsliga",
+      "gruppe": "Nachwuchs (Junioren)",
+      "bezeichnung": "Verbandsliga C-Junioren",
+      "betraege": {
+        "SR": 3000,
+        "SRA": 2500
+      },
+      "hinweis": "FWO § 14 Abs. 2 c), S. 14"
+    },
+    {
+      "id": "j-verbandsliga-twin",
+      "gruppe": "Nachwuchs (Junioren)",
+      "bezeichnung": "Verbandsliga Twin-Modell (je Einzelspiel)",
+      "betraege": {
+        "SR": 2000
+      },
+      "hinweis": "FWO § 14 Abs. 2 c), S. 14; Satz je Einzelspiel. D-Junioren-Verbandsliga: zwei Parallelspiele über einen Spielbericht (Ausschreibung Junioren 18.3.2, 18.5.2)"
+    },
+    {
+      "id": "j-a-landesliga",
+      "gruppe": "Nachwuchs (Junioren)",
+      "bezeichnung": "Landesliga A-Junioren",
+      "betraege": {
+        "SR": 2500,
+        "SRA": 2000
+      },
+      "hinweis": "FWO § 14 Abs. 2 c), S. 14"
+    },
+    {
+      "id": "j-b-landesliga",
+      "gruppe": "Nachwuchs (Junioren)",
+      "bezeichnung": "Landesliga B-Junioren",
+      "betraege": {
+        "SR": 2500,
+        "SRA": 2000
+      },
+      "hinweis": "FWO § 14 Abs. 2 c), S. 14"
+    },
+    {
+      "id": "j-c-landesliga",
+      "gruppe": "Nachwuchs (Junioren)",
+      "bezeichnung": "Landesliga C-Junioren",
+      "betraege": {
+        "SR": 2500,
+        "SRA": 2000
+      },
+      "hinweis": "FWO § 14 Abs. 2 c), S. 14"
+    },
+    {
+      "id": "j-d-landesliga",
+      "gruppe": "Nachwuchs (Junioren)",
+      "bezeichnung": "Landesliga D-Junioren",
+      "betraege": {
+        "SR": 2500
+      },
+      "hinweis": "FWO § 14 Abs. 2 c), S. 14"
+    },
+    {
+      "id": "j-kreis",
+      "gruppe": "Nachwuchs (Junioren)",
+      "bezeichnung": "Kreisebene",
+      "betraege": {
+        "SR": 2500,
+        "SRA": 2000
+      },
+      "hoechstsatz": true,
+      "hinweis": "FWO § 14 Abs. 2 c), S. 14–15; Höchstsatz; eine weitere Staffelung erfolgt in Verantwortung der KFV/SFV"
+    },
+    {
+      "id": "pokal-h-3liga-3liga",
+      "gruppe": "Pokal Herren",
+      "bezeichnung": "3. Liga gegen 3. Liga",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 50000,
+        "SRA": 30000,
+        "VIERTER": 15000
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 15"
+    },
+    {
+      "id": "pokal-h-olrl-3liga",
+      "gruppe": "Pokal Herren",
+      "bezeichnung": "Oberliga/Regionalliga gegen 3. Liga",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 30000,
+        "SRA": 15000,
+        "VIERTER": 7500
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 15"
+    },
+    {
+      "id": "pokal-h-rl-rl",
+      "gruppe": "Pokal Herren",
+      "bezeichnung": "Regionalliga gegen Regionalliga",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 30000,
+        "SRA": 15000,
+        "VIERTER": 7500
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 15"
+    },
+    {
+      "id": "pokal-h-ol-nofv",
+      "gruppe": "Pokal Herren",
+      "bezeichnung": "Oberliga gegen NOFV",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 10000,
+        "SRA": 6000,
+        "VIERTER": 4000
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 15"
+    },
+    {
+      "id": "pokal-h-vlllks-3liga-nofv",
+      "gruppe": "Pokal Herren",
+      "bezeichnung": "VL/LL/Kreispokalsieger gegen 3. Liga/NOFV",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 8000,
+        "SRA": 5000,
+        "VIERTER": 3000
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 15"
+    },
+    {
+      "id": "pokal-h-vl-vl",
+      "gruppe": "Pokal Herren",
+      "bezeichnung": "Verbandsliga gegen Verbandsliga",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 6500,
+        "SRA": 5000
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 15"
+    },
+    {
+      "id": "pokal-h-land-andere",
+      "gruppe": "Pokal Herren",
+      "bezeichnung": "alle anderen Paarungen auf Landesebene",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 5000,
+        "SRA": 4000
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 15"
+    },
+    {
+      "id": "pokal-h-kreis",
+      "gruppe": "Pokal Herren",
+      "bezeichnung": "Kreispokal",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 3500,
+        "SRA": 3000
+      },
+      "hoechstsatz": true,
+      "hinweis": "FWO § 14 Abs. 2 d), S. 15; Höchstsatz; eine weitere Staffelung erfolgt in Verantwortung der KFV/SFV"
+    },
+    {
+      "id": "pokal-f-grossfeld",
+      "gruppe": "Pokal Frauen",
+      "bezeichnung": "Landesebene Großfeld",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 5000,
+        "SRA": 3000
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 15"
+    },
+    {
+      "id": "pokal-f-verk-grossfeld",
+      "gruppe": "Pokal Frauen",
+      "bezeichnung": "verkürztes Großfeld",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 3000
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 15"
+    },
+    {
+      "id": "pokal-f-kleinfeld",
+      "gruppe": "Pokal Frauen",
+      "bezeichnung": "Kleinfeld",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 2500
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 15; die Zeile nennt keine Funktion, als SR übernommen"
+    },
+    {
+      "id": "pokal-j-grossfeld",
+      "gruppe": "Pokal Nachwuchs",
+      "bezeichnung": "Landesebene (Großfeld)",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 3000,
+        "SRA": 2500
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 15"
+    },
+    {
+      "id": "pokal-j-verk-grossfeld",
+      "gruppe": "Pokal Nachwuchs",
+      "bezeichnung": "Landesebene (verk. Großfeld)",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 2500,
+        "SRA": 2000
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 16"
+    },
+    {
+      "id": "pokal-j-kleinfeld",
+      "gruppe": "Pokal Nachwuchs",
+      "bezeichnung": "Landesebene (Kleinfeld)",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 2500
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 16"
+    },
+    {
+      "id": "pokal-j-kreis",
+      "gruppe": "Pokal Nachwuchs",
+      "bezeichnung": "Kreisebene",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 2500,
+        "SRA": 2000
+      },
+      "hoechstsatz": true,
+      "hinweis": "FWO § 14 Abs. 2 d), S. 16; Höchstsatz; eine weitere Staffelung erfolgt in Verantwortung der KFV/SFV"
+    },
+    {
+      "id": "finale-h-3liga-3liga",
+      "gruppe": "Pokalfinale",
+      "bezeichnung": "Herren: 3. Liga gegen 3. Liga",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 50000,
+        "SRA": 30000,
+        "VIERTER": 15000
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 16"
+    },
+    {
+      "id": "finale-h-andere",
+      "gruppe": "Pokalfinale",
+      "bezeichnung": "Herren: alle anderen Paarungen",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 30000,
+        "SRA": 15000,
+        "VIERTER": 10000
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 16"
+    },
+    {
+      "id": "finale-h-kreis",
+      "gruppe": "Pokalfinale",
+      "bezeichnung": "Herren: Kreisebene",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 6500,
+        "SRA": 5000,
+        "VIERTER": 3000
+      },
+      "hoechstsatz": true,
+      "hinweis": "FWO § 14 Abs. 2 d), S. 16; Höchstsatz; eine weitere Staffelung erfolgt in Verantwortung der KFV/SFV"
+    },
+    {
+      "id": "finale-f",
+      "gruppe": "Pokalfinale",
+      "bezeichnung": "Frauen",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 6000,
+        "SRA": 5000,
+        "VIERTER": 3000
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 16"
+    },
+    {
+      "id": "finale-j-grossfeld",
+      "gruppe": "Pokalfinale",
+      "bezeichnung": "Nachwuchs: Großfeld",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 5000,
+        "SRA": 4000
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 16"
+    },
+    {
+      "id": "finale-j-verk-grossfeld",
+      "gruppe": "Pokalfinale",
+      "bezeichnung": "Nachwuchs: verk. Großfeld",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 4500,
+        "SRA": 3500
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 16"
+    },
+    {
+      "id": "finale-j-kleinfeld",
+      "gruppe": "Pokalfinale",
+      "bezeichnung": "Nachwuchs: Kleinfeld",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 3500
+      },
+      "hinweis": "FWO § 14 Abs. 2 d), S. 16"
+    },
+    {
+      "id": "fs-h-land",
+      "gruppe": "Freundschaftsspiele",
+      "bezeichnung": "Herrenmannschaften Landesebene",
+      "wettbewerbe": [
+        "FREUNDSCHAFTSSPIEL"
+      ],
+      "betraege": {
+        "SR": 5000,
+        "SRA": 4000
+      },
+      "hinweis": "FWO § 14 Abs. 2 e), S. 16"
+    },
+    {
+      "id": "fs-h-land-nofv",
+      "gruppe": "Freundschaftsspiele",
+      "bezeichnung": "Herren Landesebene gegen NOFV",
+      "wettbewerbe": [
+        "FREUNDSCHAFTSSPIEL"
+      ],
+      "betraege": {
+        "SR": 6000,
+        "SRA": 4000
+      },
+      "hinweis": "FWO § 14 Abs. 2 e), S. 16"
+    },
+    {
+      "id": "fs-h-land-dfb",
+      "gruppe": "Freundschaftsspiele",
+      "bezeichnung": "Herren Landesebene gegen DFB",
+      "wettbewerbe": [
+        "FREUNDSCHAFTSSPIEL"
+      ],
+      "betraege": {
+        "SR": 10000,
+        "SRA": 6000
+      },
+      "hinweis": "FWO § 14 Abs. 2 e), S. 16"
+    },
+    {
+      "id": "fs-kreis",
+      "gruppe": "Freundschaftsspiele",
+      "bezeichnung": "Kreismannschaften",
+      "wettbewerbe": [
+        "FREUNDSCHAFTSSPIEL"
+      ],
+      "betraege": {
+        "SR": 3000,
+        "SRA": 2500
+      },
+      "hoechstsatz": true,
+      "hinweis": "FWO § 14 Abs. 2 e), S. 16; Höchstsatz"
+    },
+    {
+      "id": "fs-frauen",
+      "gruppe": "Freundschaftsspiele",
+      "bezeichnung": "Frauenmannschaften",
+      "wettbewerbe": [
+        "FREUNDSCHAFTSSPIEL"
+      ],
+      "betraege": {
+        "SR": 3000,
+        "SRA": 2500
+      },
+      "hinweis": "FWO § 14 Abs. 2 e), S. 16"
+    },
+    {
+      "id": "auswahl-herren",
+      "gruppe": "Auswahlspiele",
+      "bezeichnung": "Herren",
+      "betraege": {
+        "SR": 3500,
+        "SRA": 3000
+      },
+      "hinweis": "FWO § 14 Abs. 2 f), S. 17"
+    },
+    {
+      "id": "auswahl-frauen",
+      "gruppe": "Auswahlspiele",
+      "bezeichnung": "Frauen",
+      "betraege": {
+        "SR": 2500,
+        "SRA": 2000
+      },
+      "hinweis": "FWO § 14 Abs. 2 f), S. 17"
+    },
+    {
+      "id": "auswahl-junioren",
+      "gruppe": "Auswahlspiele",
+      "bezeichnung": "Junioren",
+      "betraege": {
+        "SR": 2500,
+        "SRA": 2000
+      },
+      "hinweis": "FWO § 14 Abs. 2 f), S. 17"
+    },
+    {
+      "id": "auswahl-juniorinnen",
+      "gruppe": "Auswahlspiele",
+      "bezeichnung": "Juniorinnen",
+      "betraege": {
+        "SR": 2000,
+        "SRA": 1500
+      },
+      "hinweis": "FWO § 14 Abs. 2 f), S. 17"
+    },
+    {
+      "id": "turnier-bis-4h",
+      "gruppe": "Turniere",
+      "bezeichnung": "Turnierdauer bis 4 Stunden",
+      "betraege": {
+        "SR": 4000
+      },
+      "hinweis": "FWO § 14 Abs. 2 h), S. 17"
+    },
+    {
+      "id": "turnier-4-6h",
+      "gruppe": "Turniere",
+      "bezeichnung": "Turnierdauer über 4 bis 6 Stunden",
+      "betraege": {
+        "SR": 5000
+      },
+      "hinweis": "FWO § 14 Abs. 2 h), S. 17"
+    },
+    {
+      "id": "turnier-6-8h",
+      "gruppe": "Turniere",
+      "bezeichnung": "Turnierdauer über 6 bis 8 Stunden",
+      "betraege": {
+        "SR": 6000
+      },
+      "hinweis": "FWO § 14 Abs. 2 h), S. 17"
+    },
+    {
+      "id": "turnier-ueber-8h",
+      "gruppe": "Turniere",
+      "bezeichnung": "Turnierdauer über 8 Stunden",
+      "betraege": {
+        "SR": 7000
+      },
+      "hinweis": "FWO § 14 Abs. 2 h), S. 17"
+    },
+    {
+      "id": "futsal-meisterschaft",
+      "gruppe": "Futsal",
+      "bezeichnung": "Futsal Meisterschaft",
+      "wettbewerbe": [
+        "PUNKTSPIEL",
+        "ENTSCHEIDUNGSSPIEL"
+      ],
+      "betraege": {
+        "SR": 2500
+      },
+      "hinweis": "FWO § 14 Abs. 2 k), S. 18; einzelne Futsalspiele"
+    },
+    {
+      "id": "futsal-pokal",
+      "gruppe": "Futsal",
+      "bezeichnung": "Futsal Pokal",
+      "wettbewerbe": [
+        "POKALSPIEL"
+      ],
+      "betraege": {
+        "SR": 2500
+      },
+      "hinweis": "FWO § 14 Abs. 2 k), S. 18; einzelne Futsalspiele"
+    },
+    {
+      "id": "beobachter-land",
+      "gruppe": "Paten und Beobachter",
+      "bezeichnung": "Beobachter Landesebene (alle Klassen)",
+      "betraege": {
+        "BEOBACHTER": 4000
+      },
+      "hinweis": "FWO § 14 Abs. 2 j), S. 18"
+    },
+    {
+      "id": "beobachter-kreis",
+      "gruppe": "Paten und Beobachter",
+      "bezeichnung": "Beobachter Kreisebene",
+      "betraege": {
+        "BEOBACHTER": 3000
+      },
+      "hoechstsatz": true,
+      "hinweis": "FWO § 14 Abs. 2 j), S. 18; Höchstsatz"
+    },
+    {
+      "id": "pate",
+      "gruppe": "Paten und Beobachter",
+      "bezeichnung": "SR-Pate",
+      "betraege": {
+        "PATE": 2000
+      },
+      "hinweis": "FWO § 14 Abs. 2 j), S. 18"
+    }
+  ],
+  "fahrtkosten": {
+    "jeKm": {
+      "PKW": 30,
+      "MOTORRAD": 8
+    }
+  },
+  "regeln": {
+    "spielausfallProzent": 50
+  }
+}

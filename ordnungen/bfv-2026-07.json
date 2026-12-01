@@ -1,0 +1,611 @@
+{
+  "format": 1,
+  "id": "bfv-2026-07",
+  "name": "BFV Spesenordnung 2026/27",
+  "herausgeber": "Bayerischer Fußball-Verband e. V.",
+  "gueltigAb": "2026-07-01",
+  "quelle": {
+    "dokument": "Anlage zur Schiedsrichterordnung des BFV",
+    "fassung": "Stand 01.07.2026 bzw. 16.07.2026 (Kleinfeld)",
+    "url": "https://www.bfv.de/binaries/content/assets/inhalt/der-bfv/satzung-richtlinien-amtliches/ordnungen/anlage-zur-schiedsrichterordnung-ab-01.07.2026-bzw.-16.07.2026.pdf",
+    "fundstelle": "Teil A Abs. 1–5 (S. 3–6), Teil B Abs. 1 und 4 (S. 6–8), Teil C Abs. 3 und 8 (S. 9–10); Förderspielbetrieb: Anweisungen für Schiedsrichter*innen 2026/27, S. 12"
+  },
+  "saetze": [
+    {
+      "id": "m-regionalliga",
+      "gruppe": "Herren",
+      "bezeichnung": "Regionalliga Bayern",
+      "betraege": {
+        "SR": 26000,
+        "SRA": 15600
+      },
+      "hoechstKm": {
+        "SRA": 60,
+        "BEOBACHTER": 150
+      },
+      "hinweis": "Anl. SRO A Abs. 1, B Abs. 4"
+    },
+    {
+      "id": "m-bayernliga",
+      "gruppe": "Herren",
+      "bezeichnung": "Bayernliga",
+      "betraege": {
+        "SR": 9800,
+        "SRA": 6200
+      },
+      "hoechstKm": {
+        "SRA": 40,
+        "BEOBACHTER": 70
+      },
+      "hinweis": "Anl. SRO A Abs. 1, B Abs. 4"
+    },
+    {
+      "id": "m-landesliga",
+      "gruppe": "Herren",
+      "bezeichnung": "Landesliga",
+      "betraege": {
+        "SR": 7200,
+        "SRA": 4600
+      },
+      "hoechstKm": {
+        "SRA": 30,
+        "BEOBACHTER": 60
+      },
+      "hinweis": "Anl. SRO A Abs. 1, B Abs. 4"
+    },
+    {
+      "id": "m-bezirksliga",
+      "gruppe": "Herren",
+      "bezeichnung": "Bezirksliga",
+      "betraege": {
+        "SR": 6200,
+        "SRA": 3600
+      },
+      "hoechstKm": {
+        "SRA": 30,
+        "BEOBACHTER": 50
+      },
+      "hinweis": "Anl. SRO A Abs. 1, B Abs. 4"
+    },
+    {
+      "id": "m-kreisliga",
+      "gruppe": "Herren",
+      "bezeichnung": "Kreisliga",
+      "betraege": {
+        "SR": 5200,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 100,
+        "SRA": 20,
+        "BEOBACHTER": 40
+      },
+      "hinweis": "Anl. SRO A Abs. 1, B Abs. 4"
+    },
+    {
+      "id": "m-kreisklasse-a-klasse",
+      "gruppe": "Herren",
+      "bezeichnung": "Kreisklasse, A-Klasse",
+      "betraege": {
+        "SR": 4600,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 70,
+        "SRA": 20
+      },
+      "hinweis": "Anl. SRO A Abs. 1, B Abs. 4; SRA nach C Abs. 3 wie Herren-Kreisliga (26 €, 20 km)"
+    },
+    {
+      "id": "m-b-c-klasse",
+      "gruppe": "Herren",
+      "bezeichnung": "B- und C-Klasse",
+      "betraege": {
+        "SR": 4100,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 60,
+        "SRA": 20
+      },
+      "hinweis": "Anl. SRO A Abs. 1, B Abs. 4; SRA nach C Abs. 3 wie Herren-Kreisliga (26 €, 20 km)"
+    },
+    {
+      "id": "m-sonstige",
+      "gruppe": "Herren",
+      "bezeichnung": "Alle sonstigen Herren-, Senioren-, Firmen- und Freizeitmannschaften",
+      "betraege": {
+        "SR": 3100,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 60,
+        "SRA": 20
+      },
+      "hinweis": "Anl. SRO A Abs. 1; 60 km: B Abs. 4 („Herren Reserven“, „Herren Freizeit“) und Saisonkarte 2026/27 („Andere Herrenspiele“); SRA nach C Abs. 3 wie Herren-Kreisliga (26 €, 20 km)"
+    },
+    {
+      "id": "f-bundesliga-fs",
+      "gruppe": "Frauen",
+      "bezeichnung": "Freundschaftsspiele Frauen-Bundesliga",
+      "wettbewerbe": [
+        "FREUNDSCHAFTSSPIEL"
+      ],
+      "betraege": {
+        "SR": 7200,
+        "SRA": 4600
+      },
+      "hinweis": "Anl. SRO A Abs. 2; B Abs. 4 nennt dafür keine Grenze"
+    },
+    {
+      "id": "f-bayernliga",
+      "gruppe": "Frauen",
+      "bezeichnung": "Frauen-Bayernliga",
+      "betraege": {
+        "SR": 6200,
+        "SRA": 3600
+      },
+      "hoechstKm": {
+        "SRA": 40
+      },
+      "hinweis": "Anl. SRO A Abs. 2, B Abs. 4"
+    },
+    {
+      "id": "f-landesliga",
+      "gruppe": "Frauen",
+      "bezeichnung": "Frauen-Landesliga",
+      "betraege": {
+        "SR": 5200,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SRA": 30
+      },
+      "hinweis": "Anl. SRO A Abs. 2, B Abs. 4"
+    },
+    {
+      "id": "f-bezirksoberliga",
+      "gruppe": "Frauen",
+      "bezeichnung": "Frauen-Bezirksoberliga",
+      "betraege": {
+        "SR": 4600,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 100
+      },
+      "hinweis": "Anl. SRO A Abs. 2, B Abs. 4 (für SRA keine Grenze angegeben)"
+    },
+    {
+      "id": "f-bezirksliga",
+      "gruppe": "Frauen",
+      "bezeichnung": "Frauen-Bezirksliga",
+      "betraege": {
+        "SR": 4100,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 70
+      },
+      "hinweis": "Anl. SRO A Abs. 2, B Abs. 4 (für SRA keine Grenze angegeben)"
+    },
+    {
+      "id": "f-sonstige",
+      "gruppe": "Frauen",
+      "bezeichnung": "Alle sonstigen Frauenmannschaften",
+      "betraege": {
+        "SR": 3600,
+        "SRA": 2000
+      },
+      "hoechstKm": {
+        "SR": 60
+      },
+      "hinweis": "Anl. SRO A Abs. 2; 60 km: B Abs. 4 („Frauen Kreis“, „Frauen Freizeit“), für SRA keine Grenze angegeben"
+    },
+    {
+      "id": "j-a-bayernliga",
+      "gruppe": "Junioren",
+      "bezeichnung": "(U 19) A-Junioren-Bayernliga",
+      "betraege": {
+        "SR": 6200,
+        "SRA": 3600
+      },
+      "hoechstKm": {
+        "SRA": 40,
+        "BEOBACHTER": 50
+      },
+      "hinweis": "Anl. SRO A Abs. 3, B Abs. 4"
+    },
+    {
+      "id": "j-b-bayernliga",
+      "gruppe": "Junioren",
+      "bezeichnung": "(U 17) B-Junioren-Bayernliga",
+      "betraege": {
+        "SR": 5200,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SRA": 40,
+        "BEOBACHTER": 50
+      },
+      "hinweis": "Anl. SRO A Abs. 3, B Abs. 4"
+    },
+    {
+      "id": "j-c-bayernliga",
+      "gruppe": "Junioren",
+      "bezeichnung": "(U 15) C-Junioren-Bayernliga",
+      "betraege": {
+        "SR": 4600,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SRA": 40,
+        "BEOBACHTER": 50
+      },
+      "hinweis": "Anl. SRO A Abs. 3, B Abs. 4"
+    },
+    {
+      "id": "j-a-landesliga",
+      "gruppe": "Junioren",
+      "bezeichnung": "(U 19) A-Junioren-Landesliga",
+      "betraege": {
+        "SR": 4600,
+        "SRA": 2000
+      },
+      "hoechstKm": {
+        "SRA": 30
+      },
+      "hinweis": "Anl. SRO A Abs. 3, B Abs. 4"
+    },
+    {
+      "id": "j-b-landesliga",
+      "gruppe": "Junioren",
+      "bezeichnung": "(U 17) B-Junioren-Landesliga",
+      "betraege": {
+        "SR": 4600,
+        "SRA": 2000
+      },
+      "hoechstKm": {
+        "SRA": 30
+      },
+      "hinweis": "Anl. SRO A Abs. 3, B Abs. 4"
+    },
+    {
+      "id": "j-ab-bezirksoberliga",
+      "gruppe": "Junioren",
+      "bezeichnung": "(U19) A- und (U17) B-Junioren Bezirks(ober)liga",
+      "betraege": {
+        "SR": 4100,
+        "SRA": 2000
+      },
+      "hoechstKm": {
+        "SR": 60,
+        "SRA": 20
+      },
+      "hinweis": "Anl. SRO A Abs. 3; km: B Abs. 4 „Junioren Bezirksoberliga“, Saisonkarte „Junioren/Juniorinnen Bezirksliga“"
+    },
+    {
+      "id": "j-ab-kreisliga",
+      "gruppe": "Junioren",
+      "bezeichnung": "(U19) A- und (U17) B-Junioren Kreisliga",
+      "betraege": {
+        "SR": 4100,
+        "SRA": 2000
+      },
+      "hoechstKm": {
+        "SR": 50
+      },
+      "hinweis": "Anl. SRO A Abs. 3; 50 km: B Abs. 4 „Junioren Kreis“, für SRA keine Grenze angegeben"
+    },
+    {
+      "id": "j-ab-sonstige",
+      "gruppe": "Junioren",
+      "bezeichnung": "Alle sonstigen (U19) A- und (U17) B-Juniorenmannschaften",
+      "betraege": {
+        "SR": 3600,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 50,
+        "SRA": 20
+      },
+      "hinweis": "Anl. SRO A Abs. 3; 50 km: B Abs. 4 „Junioren Kreis“; SRA nach C Abs. 3 wie Herren-Kreisliga (26 €, 20 km)"
+    },
+    {
+      "id": "j-cd-bezirksoberliga",
+      "gruppe": "Junioren",
+      "bezeichnung": "(U15) C- und (U13) D-Junioren Bezirks(ober)liga",
+      "betraege": {
+        "SR": 3600,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 60,
+        "SRA": 20
+      },
+      "hinweis": "Anl. SRO A Abs. 3; km: B Abs. 4 „Junioren Bezirksoberliga“; SRA nach C Abs. 3 wie Herren-Kreisliga (26 €, 20 km)"
+    },
+    {
+      "id": "j-cd-kreisliga",
+      "gruppe": "Junioren",
+      "bezeichnung": "(U15) C- und (U13) D-Junioren Kreisliga",
+      "betraege": {
+        "SR": 3600,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 50,
+        "SRA": 20
+      },
+      "hinweis": "Anl. SRO A Abs. 3; 50 km: B Abs. 4 „Junioren Kreis“; SRA nach C Abs. 3 wie Herren-Kreisliga (26 €, 20 km)"
+    },
+    {
+      "id": "j-cde-sonstige",
+      "gruppe": "Junioren",
+      "bezeichnung": "Alle übrigen C-/D-/E-Juniorenmannschaften (Großfeld)",
+      "betraege": {
+        "SR": 3100,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 50,
+        "SRA": 20
+      },
+      "hinweis": "Anl. SRO A Abs. 3; 50 km: B Abs. 4 „Junioren Kreis“; SRA nach C Abs. 3 wie Herren-Kreisliga (26 €, 20 km)"
+    },
+    {
+      "id": "j-cde-kleinfeld",
+      "gruppe": "Junioren",
+      "bezeichnung": "Alle übrigen C-/D-/E-Juniorenmannschaften (Kleinfeld, z. B. 7 gegen 7, Zwillingsspiel)",
+      "betraege": {
+        "SR": 2400,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 50,
+        "SRA": 20
+      },
+      "hinweis": "Anl. SRO A Abs. 3, gilt laut Kopfzeile der Anlage ab 16.07.2026; 50 km: B Abs. 4 „Junioren Kreis“; SRA nach C Abs. 3 wie Herren-Kreisliga (26 €, 20 km)"
+    },
+    {
+      "id": "jw-b-bayernliga",
+      "gruppe": "Juniorinnen",
+      "bezeichnung": "(U 17) B-Juniorinnen-Bayernliga",
+      "betraege": {
+        "SR": 4600,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SRA": 40,
+        "BEOBACHTER": 50
+      },
+      "hinweis": "Anl. SRO A Abs. 4, B Abs. 4"
+    },
+    {
+      "id": "jw-b-landesliga",
+      "gruppe": "Juniorinnen",
+      "bezeichnung": "(U 17) B-Juniorinnen-Landesliga",
+      "betraege": {
+        "SR": 3600,
+        "SRA": 2000
+      },
+      "hoechstKm": {
+        "SRA": 30
+      },
+      "hinweis": "Anl. SRO A Abs. 4, B Abs. 4"
+    },
+    {
+      "id": "jw-ab-bezirk",
+      "gruppe": "Juniorinnen",
+      "bezeichnung": "Alle sonstigen A- und B-Juniorinnen, Bezirksoberliga oder Bezirksliga",
+      "betraege": {
+        "SR": 3100,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 60,
+        "SRA": 20
+      },
+      "hinweis": "Anl. SRO A Abs. 4; km: B Abs. 4 „Juniorinnen Bezirksoberliga oder Bezirksliga“; SRA nach C Abs. 3 wie Herren-Kreisliga (26 €, 20 km)"
+    },
+    {
+      "id": "jw-ab-kreis",
+      "gruppe": "Juniorinnen",
+      "bezeichnung": "Alle sonstigen A- und B-Juniorinnen, Kreis",
+      "betraege": {
+        "SR": 3100,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 50,
+        "SRA": 20
+      },
+      "hinweis": "Anl. SRO A Abs. 4; 50 km: B Abs. 4 „Juniorinnen Kreis“; SRA nach C Abs. 3 wie Herren-Kreisliga (26 €, 20 km)"
+    },
+    {
+      "id": "jw-cde-bezirk",
+      "gruppe": "Juniorinnen",
+      "bezeichnung": "Alle übrigen C-/D-/E-Juniorinnen, Bezirksoberliga oder Bezirksliga",
+      "betraege": {
+        "SR": 2600,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 60,
+        "SRA": 20
+      },
+      "hinweis": "Anl. SRO A Abs. 4; km: B Abs. 4 „Juniorinnen Bezirksoberliga oder Bezirksliga“; SRA nach C Abs. 3 wie Herren-Kreisliga (26 €, 20 km)"
+    },
+    {
+      "id": "jw-cde-kreis",
+      "gruppe": "Juniorinnen",
+      "bezeichnung": "Alle übrigen C-/D-/E-Juniorinnen, Kreis",
+      "betraege": {
+        "SR": 2600,
+        "SRA": 2600
+      },
+      "hoechstKm": {
+        "SR": 50,
+        "SRA": 20
+      },
+      "hinweis": "Anl. SRO A Abs. 4; 50 km: B Abs. 4 „Juniorinnen Kreis“; SRA nach C Abs. 3 wie Herren-Kreisliga (26 €, 20 km)"
+    },
+    {
+      "id": "beob-regionalliga",
+      "gruppe": "Beobachter und Paten",
+      "bezeichnung": "SR-Beobachter, Regionalliga Bayern",
+      "betraege": {
+        "BEOBACHTER": 6200
+      },
+      "hoechstKm": {
+        "BEOBACHTER": 150
+      },
+      "hinweis": "Anl. SRO A Abs. 5, B Abs. 4; gilt auch für Coaches"
+    },
+    {
+      "id": "beob-regionalliga-home",
+      "gruppe": "Beobachter und Paten",
+      "bezeichnung": "SR-Beobachter, Regionalliga Bayern, Home-Office-Verfahren",
+      "betraege": {
+        "BEOBACHTER": 7200
+      },
+      "hinweis": "Anl. SRO A Abs. 5; ohne Anreise"
+    },
+    {
+      "id": "beob-bayernliga",
+      "gruppe": "Beobachter und Paten",
+      "bezeichnung": "SR-Beobachter, Bayernliga",
+      "betraege": {
+        "BEOBACHTER": 4100
+      },
+      "hoechstKm": {
+        "BEOBACHTER": 70
+      },
+      "hinweis": "Anl. SRO A Abs. 5, B Abs. 4; gilt auch für Coaches"
+    },
+    {
+      "id": "beob-bayernliga-home",
+      "gruppe": "Beobachter und Paten",
+      "bezeichnung": "SR-Beobachter, Bayernliga, Home-Office-Verfahren",
+      "betraege": {
+        "BEOBACHTER": 4600
+      },
+      "hinweis": "Anl. SRO A Abs. 5; ohne Anreise"
+    },
+    {
+      "id": "beob-landesliga",
+      "gruppe": "Beobachter und Paten",
+      "bezeichnung": "SR-Beobachter, Landesliga",
+      "betraege": {
+        "BEOBACHTER": 3600
+      },
+      "hoechstKm": {
+        "BEOBACHTER": 60
+      },
+      "hinweis": "Anl. SRO A Abs. 5, B Abs. 4; gilt auch für Coaches"
+    },
+    {
+      "id": "beob-landesliga-home",
+      "gruppe": "Beobachter und Paten",
+      "bezeichnung": "SR-Beobachter, Landesliga, Home-Office-Verfahren",
+      "betraege": {
+        "BEOBACHTER": 4100
+      },
+      "hinweis": "Anl. SRO A Abs. 5; ohne Anreise"
+    },
+    {
+      "id": "beob-bezirksliga",
+      "gruppe": "Beobachter und Paten",
+      "bezeichnung": "SR-Beobachter, Bezirksliga",
+      "betraege": {
+        "BEOBACHTER": 2600
+      },
+      "hoechstKm": {
+        "BEOBACHTER": 50
+      },
+      "hinweis": "Anl. SRO A Abs. 5, B Abs. 4; Abrechnung nach C Abs. 5 laut Durchführungsbestimmungen des VSA"
+    },
+    {
+      "id": "beob-bezirksliga-home",
+      "gruppe": "Beobachter und Paten",
+      "bezeichnung": "SR-Beobachter, Bezirksliga, Home-Office-Verfahren",
+      "betraege": {
+        "BEOBACHTER": 3600
+      },
+      "hinweis": "Anl. SRO A Abs. 5; ohne Anreise"
+    },
+    {
+      "id": "beob-kreisliga",
+      "gruppe": "Beobachter und Paten",
+      "bezeichnung": "SR-Beobachter, Kreisliga",
+      "betraege": {
+        "BEOBACHTER": 1500
+      },
+      "hoechstKm": {
+        "BEOBACHTER": 40
+      },
+      "hinweis": "Anl. SRO A Abs. 5, B Abs. 4; Abrechnung nach C Abs. 5 laut Durchführungsbestimmungen des VSA"
+    },
+    {
+      "id": "pate",
+      "gruppe": "Beobachter und Paten",
+      "bezeichnung": "Pateneinsatz zur Betreuung SR-Neulinge oder Tandem-SR-Einsatz",
+      "betraege": {
+        "PATE": 1500
+      },
+      "hinweis": "Anl. SRO A Abs. 5; Abrechnung nach C Abs. 5 laut Durchführungsbestimmungen des VSA"
+    },
+    {
+      "id": "foerder-u16",
+      "gruppe": "Förderspielbetrieb",
+      "bezeichnung": "U16-Junioren (Spesensatz der U17-Junioren-Bayernliga)",
+      "betraege": {
+        "SR": 5200
+      },
+      "hinweis": "Anweisungen SR 2026/27, BFV-Förderspielbetrieb; Einzel-SR, kein SR-Team"
+    },
+    {
+      "id": "foerder-u14",
+      "gruppe": "Förderspielbetrieb",
+      "bezeichnung": "U14-Junioren (Spesensatz der U15-Junioren-Bayernliga)",
+      "betraege": {
+        "SR": 4600
+      },
+      "hinweis": "Anweisungen SR 2026/27, BFV-Förderspielbetrieb; Einzel-SR, kein SR-Team"
+    },
+    {
+      "id": "foerder-u13",
+      "gruppe": "Förderspielbetrieb",
+      "bezeichnung": "U13-Junioren",
+      "betraege": {
+        "SR": 2400
+      },
+      "hinweis": "Anweisungen SR 2026/27, BFV-Förderspielbetrieb; 24,00 € je SR"
+    },
+    {
+      "id": "foerder-u12",
+      "gruppe": "Förderspielbetrieb",
+      "bezeichnung": "U12-Junioren Einzelspieltag",
+      "betraege": {
+        "SR": 2400
+      },
+      "hinweis": "Anweisungen SR 2026/27, BFV-Förderspielbetrieb; 24,00 € je SR"
+    }
+  ],
+  "fahrtkosten": {
+    "jeKm": {
+      "PKW": 30
+    },
+    "jeKmMitGespann": {
+      "PKW": 35
+    }
+  },
+  "regeln": {
+    "spielausfallProzent": 50,
+    "vierterWie": "SRA"
+  },
+  "braucht": [
+    "jeKmMitGespann",
+    "hoechstKm"
+  ]
+}
