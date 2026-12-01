@@ -43,3 +43,11 @@ Das ist kein Angebot des Thüringer Fußball-Verbands. Maßgeblich sind die Ordn
 ## Pflege
 
 Die Dateien werden aus dem Quelltext der App erzeugt und hier unverändert abgelegt. Änderungen bitte nicht von Hand in diesem Repo vornehmen.
+
+`main` ist geschützt:
+
+- Änderungen kommen nur über einen Pull Request nach `main`, direkte Pushes sind gesperrt. Das gilt auch für Administratoren.
+- Force-Push und Löschen von `main` sind gesperrt.
+- Ein Pull Request lässt sich erst mergen, wenn die Prüfung `pruefen` bestanden ist.
+
+Die Prüfung (`pruefen.mjs`, läuft ohne Abhängigkeiten mit `node pruefen.mjs`) kontrolliert jede Datei: gültiges JSON, erwartete Felder, Kennungen, Beträge im Rahmen (Pauschalen bis 1.000 €, Kilometersätze bis 2 €) und dass jede Spielklasse auf einen Satz zeigt, den die aktuelle Ordnung des Verbands kennt. Dateien, die nicht im Verzeichnis stehen, werden abgelehnt.
