@@ -14,11 +14,30 @@
     {
       "verband": "tfv",
       "verbandName": "Thüringer FV",
+      "id": "tfv-2025-07",
+      "fassung": 2,
+      "name": "TFV Spesenordnung 2025/26",
+      "gueltigAb": "2025-07-01",
+      "gueltigBis": "2026-06-30",
+      "datei": "tfv-2025-07-f2.json"
+    },
+    {
+      "verband": "tfv",
+      "verbandName": "Thüringer FV",
       "id": "tfv-2026-07",
       "fassung": 1,
       "name": "TFV Spesenordnung 2026/27",
       "gueltigAb": "2026-07-01",
       "datei": "tfv-2026-07.json"
+    },
+    {
+      "verband": "tfv",
+      "verbandName": "Thüringer FV",
+      "id": "tfv-2026-07",
+      "fassung": 2,
+      "name": "TFV Spesenordnung 2026/27",
+      "gueltigAb": "2026-07-01",
+      "datei": "tfv-2026-07-f2.json"
     },
     {
       "verband": "fsa",
@@ -37,6 +56,15 @@
       "name": "BFV Spesenordnung 2026/27",
       "gueltigAb": "2026-07-01",
       "datei": "bfv-2026-07.json"
+    },
+    {
+      "verband": "bfv",
+      "verbandName": "Bayerischer FV",
+      "id": "bfv-2026-07",
+      "fassung": 2,
+      "name": "BFV Spesenordnung 2026/27",
+      "gueltigAb": "2026-07-01",
+      "datei": "bfv-2026-07-f2.json"
     }
   ]
 }

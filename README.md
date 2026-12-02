@@ -15,6 +15,7 @@
 | `ordnungen/fsa-2026-07.json` | Spesenordnung des FSA, gültig ab 01.07.2026 |
 | `spielklassen/bfv.json` | Spielklassen des Bayerischen Fußball-Verbands, Stand 01.07.2026 |
 | `ordnungen/bfv-2026-07.json` | Spesenordnung des BFV, gültig ab 01.07.2026 |
+| `ordnungen/tfv-2026-07-f2.json`, `tfv-2025-07-f2.json`, `bfv-2026-07-f2.json` | Zweite Fassung dieser drei Ordnungen: dazu die Turniersätze nach Dauer |
 
 Kennungen von Ordnungen und Spielklassen beginnen mit dem Kürzel des Verbands (`tfv-`, `fsa-`, `bfv-`).
 
@@ -41,13 +42,14 @@ Die App prüft jede geladene Liste, bevor sie etwas übernimmt, und lehnt sie al
 
 Eine Ordnung hat `format`, `id`, `name`, `herausgeber`, `gueltigAb`, optional `gueltigBis`, `quelle`, `saetze`, `fahrtkosten` und optional `regeln`. Jeder Satz hat eine `id`, eine `bezeichnung`, optional eine `gruppe`, die Spielarten, für die er gilt (`wettbewerbe`), und die Beträge je Funktion in ganzen Cent (`betraege`: `SR`, `SRA`, `VIERTER`, `PATE`, `BEOBACHTER`). `fahrtkosten.jeKm` nennt den Satz je Kilometer in Cent.
 
-Drei Angaben sind freiwillig und kommen nur bei manchen Verbänden vor:
+Vier Angaben sind freiwillig und kommen nur bei manchen Verbänden vor:
 
 - `fahrtkosten.jeKmMitGespann`: Satz je Kilometer für den Schiedsrichter, der sein Gespann mitnimmt (BFV: 35 Cent)
 - `hoechstKm` an einem Satz: höchstens abrechenbare Kilometer der einfachen Strecke je Funktion (BFV)
 - `hoechstsatz` an einem Satz: Die Beträge sind Höchstsätze, der Kreis darf weniger festlegen (FSA, Kreisebene)
+- `nachDauer` an einem Satz: Abrechnung nach Dauer statt je Spiel (Turniere). `jeStunde` nennt den Betrag je Stunde und Funktion. Mit `pauschalBisStunden` gilt bis zu dieser Dauer die Pauschale aus `betraege`, darüber der Stundensatz für die ganze Dauer (TFV: bis 3 Stunden 30 €, darüber 8 € je Stunde). `schrittMinuten` sagt, auf welche Schritte die Dauer aufgerundet wird (ohne Angabe volle Stunden, BFV: 30), `vorlaufMinuten`, wie lange vor dem Beginn die Zeit frühestens zählt (TFV: 30).
 
-Wer `jeKmMitGespann` oder `hoechstKm` verwendet, nennt das in `braucht`. Eine App, die eine dort genannte Regel nicht kennt, übernimmt die Ordnung nicht, statt falsch zu rechnen.
+Wer `jeKmMitGespann`, `hoechstKm` oder `nachDauer` verwendet, nennt das in `braucht`. Eine App, die eine dort genannte Regel nicht kennt, übernimmt die Ordnung nicht, statt falsch zu rechnen.
 
 Die App prüft auch jede Ordnung und zeigt vor dem Übernehmen, was sich gegenüber dem Stand auf dem Handy ändert. Übernommen wird erst nach Bestätigung.
 
@@ -55,7 +57,7 @@ Die App prüft auch jede Ordnung und zeigt vor dem Übernehmen, was sich gegenü
 
 - Spielordnung des TFV, Stand 01.07.2026, § 4 Ziff. 1 und § 22
 - Jugendordnung des TFV, Stand 01.07.2026, § 7 Abs. 1 und 2
-- Finanzordnung des TFV, Anlage 1 Spesenordnung, Stand 01.07.2026, §§ 2 und 3 sowie § 10 Abs. 1 (Sätze und Fahrtkosten)
+- Finanzordnung des TFV, Anlage 1 Spesenordnung, Stand 01.07.2026, §§ 2, 3 und 5 sowie § 10 Abs. 1 (Sätze, Turniere und Fahrtkosten)
 - Die Ordnung für 2025/26 ist aus der Fassung vom 01.07.2026 zurückgerechnet, um die Änderungsanträge 74 und 75/2025-28 des TFV. Das steht auch in ihrer Quellenangabe.
 
 Das ist kein Angebot des Thüringer Fußball-Verbands. Maßgeblich sind die Ordnungen des Verbands.
@@ -81,4 +83,4 @@ Die Prüfung (`pruefen.mjs`, läuft ohne Abhängigkeiten mit `node pruefen.mjs`)
 ## Quellen der BFV-Daten
 
 - Anlage zur Schiedsrichterordnung des BFV, Stand 01.07.2026 bzw. 16.07.2026, Teile A bis C (Sätze, Fahrtkosten, Höchst-Kilometer)
-- Spielordnung, Stand 06.07.2026; Jugendordnung, Stand 16.07.2026; Frauen- und Mädchenordnung, Stand 01.07.2026; Spesen-Saisonkarte 2026/27 des Verbands-Schiedsrichterausschusses
+- Spielordnung, Stand 06.07.2026; Jugendordnung, Stand 16.07.2026; Frauen- und Mädchenordnung, Stand 01.07.2026; Spesen-Saisonkarte 2026/27 des Verbands-Schiedsrichterausschusses (daraus auch die Stundensätze für Turniere)

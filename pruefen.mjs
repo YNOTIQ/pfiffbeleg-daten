@@ -19,8 +19,9 @@ const FUNKTIONEN = ['SR', 'SRA', 'VIERTER', 'PATE', 'BEOBACHTER'];
 const VERKEHRSMITTEL = ['PKW', 'MOTORRAD'];
 const MAX_PAUSCHALE = 100_000; // 1.000,00 € in Cent
 const MAX_JE_KM = 200; // 2,00 € in Cent
+const MAX_JE_STUNDE = 20_000; // 200,00 € in Cent
 /** Regeln, die eine Ordnung in „braucht“ nennen muss, wenn sie sie verwendet (ADR-011 im App-Repo). */
-const MERKMALE = ['jeKmMitGespann', 'hoechstKm'];
+const MERKMALE = ['jeKmMitGespann', 'hoechstKm', 'nachDauer'];
 
 const fassungGut = (w) => Number.isInteger(w) && w >= 1 && w <= 999;
 /** Dateiname aus Kennung und Fassung: erste Fassung ohne Zusatz, danach -f2, -f3 … */
@@ -54,6 +55,25 @@ function pruefeQuelle(datei, q) {
 /** Kennungen der Sätze je Verband, aus der Ordnung mit dem jüngsten „gültig ab“. Für die Spielklassen. */
 const saetzeJeVerband = new Map();
 
+/** Abrechnung nach Dauer (Turniere, ADR-013 im App-Repo): Stundensatz je Funktion, optional Pauschale bis zu einer Grenze. */
+function pruefeDauerregel(datei, wo, s) {
+  const d = s.nachDauer;
+  if (!objekt(d) || !objekt(d.jeStunde) || Object.keys(d.jeStunde).length === 0) return melde(datei, `${wo}: „nachDauer“ ohne Stundensatz.`);
+  for (const [funktion, betrag] of Object.entries(d.jeStunde)) {
+    if (!FUNKTIONEN.includes(funktion)) melde(datei, `${wo}: unbekannte Funktion „${funktion}“ beim Stundensatz.`);
+    if (!cent(betrag, MAX_JE_STUNDE)) melde(datei, `${wo}: Stundensatz ${funktion} ist kein Betrag in ganzen Cent zwischen 0 und ${MAX_JE_STUNDE}.`);
+  }
+  const betraege = objekt(s.betraege) ? s.betraege : {};
+  if (d.pauschalBisStunden !== undefined) {
+    if (!(Number.isInteger(d.pauschalBisStunden) && d.pauschalBisStunden >= 1 && d.pauschalBisStunden <= 24)) melde(datei, `${wo}: „pauschalBisStunden“ ist keine ganze Zahl zwischen 1 und 24.`);
+    for (const funktion of Object.keys(d.jeStunde)) if (betraege[funktion] === undefined) melde(datei, `${wo}: Für ${funktion} fehlt die Pauschale bis ${d.pauschalBisStunden} Stunden.`);
+  } else if (Object.keys(betraege).length > 0) melde(datei, `${wo}: Eine Pauschale neben dem Stundensatz braucht „pauschalBisStunden“.`);
+  if (d.schrittMinuten !== undefined && !(Number.isInteger(d.schrittMinuten) && d.schrittMinuten >= 1 && d.schrittMinuten <= 60 && 60 % d.schrittMinuten === 0)) {
+    melde(datei, `${wo}: „schrittMinuten“ muss die Stunde ohne Rest teilen (1 bis 60).`);
+  }
+  if (d.vorlaufMinuten !== undefined && !(Number.isInteger(d.vorlaufMinuten) && d.vorlaufMinuten >= 0 && d.vorlaufMinuten <= 180)) melde(datei, `${wo}: „vorlaufMinuten“ ist keine ganze Zahl zwischen 0 und 180.`);
+}
+
 function pruefeOrdnung(datei, o, eintrag) {
   if (!objekt(o)) return melde(datei, 'keine Spesenordnung.');
   if (o.format !== 1) melde(datei, `unbekanntes Format ${JSON.stringify(o.format)}.`);
@@ -77,7 +97,8 @@ function pruefeOrdnung(datei, o, eintrag) {
     if (!text(s.bezeichnung, 120)) melde(datei, `${wo}: Bezeichnung fehlt oder ist zu lang.`);
     if (s.gruppe !== undefined && !text(s.gruppe, 80)) melde(datei, `${wo}: Gruppe ist leer oder zu lang.`);
     if (s.hinweis !== undefined && !text(s.hinweis, 300)) melde(datei, `${wo}: Hinweis ist leer oder zu lang.`);
-    if (!objekt(s.betraege) || Object.keys(s.betraege).length === 0) melde(datei, `${wo}: kein Betrag.`);
+    // Ein Satz nach Dauer (Turnier) braucht keinen Betrag je Spiel, wenn er nur je Stunde rechnet.
+    if (!objekt(s.betraege) || (Object.keys(s.betraege).length === 0 && s.nachDauer === undefined)) melde(datei, `${wo}: kein Betrag.`);
     else {
       for (const [funktion, betrag] of Object.entries(s.betraege)) {
         if (!FUNKTIONEN.includes(funktion)) melde(datei, `${wo}: unbekannte Funktion „${funktion}“.`);
@@ -96,6 +117,7 @@ function pruefeOrdnung(datei, o, eintrag) {
         }
     }
     if (s.hoechstsatz !== undefined && typeof s.hoechstsatz !== 'boolean') melde(datei, `${wo}: „hoechstsatz“ ist kein Wahrheitswert.`);
+    if (s.nachDauer !== undefined) pruefeDauerregel(datei, wo, s);
   }
   if (!objekt(o.fahrtkosten) || !objekt(o.fahrtkosten.jeKm)) melde(datei, '„fahrtkosten.jeKm“ fehlt.');
   else {
@@ -118,6 +140,7 @@ function pruefeOrdnung(datei, o, eintrag) {
   else {
     if (objekt(o.fahrtkosten) && o.fahrtkosten.jeKmMitGespann !== undefined && !braucht.includes('jeKmMitGespann')) melde(datei, 'Satz für das Gespann ohne „jeKmMitGespann“ in „braucht“.');
     if (Array.isArray(o.saetze) && o.saetze.some((s) => objekt(s) && s.hoechstKm !== undefined) && !braucht.includes('hoechstKm')) melde(datei, 'Höchst-Kilometer ohne „hoechstKm“ in „braucht“.');
+    if (Array.isArray(o.saetze) && o.saetze.some((s) => objekt(s) && s.nachDauer !== undefined) && !braucht.includes('nachDauer')) melde(datei, 'Satz nach Dauer ohne „nachDauer“ in „braucht“.');
   }
   // Die Kennung beginnt mit dem Kürzel des Verbands; daran erkennt die App, zu welchem Verband sie gehört.
   if (typeof o.id === 'string' && !o.id.startsWith(`${eintrag.verband}-`)) melde(datei, `Kennung „${o.id}“ beginnt nicht mit „${eintrag.verband}-“.`);
