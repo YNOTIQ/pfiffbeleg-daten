@@ -1,0 +1,525 @@
+{
+  "format": 1,
+  "id": "fsa-2026-07",
+  "kuerzel": "fsa",
+  "verband": "Fußballverband Sachsen-Anhalt",
+  "herausgeber": "Fußballverband Sachsen-Anhalt e. V.",
+  "stand": "2026-07-01",
+  "quellen": [
+    {
+      "dokument": "Spielordnung des FSA",
+      "fassung": "Stand 01.07.2026",
+      "url": "https://fsa-online.de/api/media/file/2026-07-01_Spielordnung%20FSA_mit%20DFB_final.pdf",
+      "fundstelle": "§ 11 Ziff. 4 (S. 17), § 17 Ziff. 1 (S. 22), § 19 Ziff. 10"
+    },
+    {
+      "dokument": "Jugendordnung des FSA",
+      "fassung": "Stand 09.10.2026",
+      "url": "https://fsa-online.de/api/media/file/2026-10-09_Jugendordnung%20FSA.pdf",
+      "fundstelle": "§ 12 Ziff. 8 und 10 (S. 15)"
+    },
+    {
+      "dokument": "Ausschreibung Spielbetrieb der Herren 2026/27",
+      "fassung": "Stand 16.07.2026",
+      "url": "https://fsa-online.de/api/media/file/2026-07-22_Ausschreibung_Landesspielbetrieb_Herren_26-27_Stand_16_07__2026_korriegiert.pdf",
+      "fundstelle": "Ziff. 2.2, 2.3"
+    },
+    {
+      "dokument": "Ausschreibung Spielbetrieb der Frauen 2026/2027",
+      "fassung": "Saison 2026/27",
+      "url": "https://fsa-online.de/api/media/file/Ausschreibung_Spielbetrieb%20Frauen_2026_2027.pdf",
+      "fundstelle": "Ziff. 2.1–2.3"
+    },
+    {
+      "dokument": "Ausschreibung Spielbetrieb der D- bis A-Junioren 2026/27",
+      "fassung": "Saison 2026/27",
+      "url": "https://fsa-online.de/api/media/file/Ausschreibung_Landesspielbetrieb_Junioren_2026_27.pdf",
+      "fundstelle": "Ziff. 17.1, 18.3"
+    },
+    {
+      "dokument": "Ausschreibung Spielbetrieb der Juniorinnen 2026/2027",
+      "fassung": "Saison 2026/27",
+      "url": "https://fsa-online.de/api/media/file/Ausschreibung_Spielbetrieb_Juniorinnen_2026_2027.pdf"
+    },
+    {
+      "dokument": "Ausschreibung dachbleche24-Landespokal der Herren 2026/27",
+      "fassung": "Stand 30.06.2026",
+      "url": "https://fsa-online.de/api/media/file/2026_06_30%20Ausschreibung%20dachbleche24-Landespokal%20Saison%202026_2027.pdf",
+      "fundstelle": "Ziff. 1.3"
+    },
+    {
+      "dokument": "Ausschreibung Polytan FSA-Pokal und FSA-Kleinfeldpokal der Frauen 2026/2027",
+      "fassung": "Saison 2026/27",
+      "url": "https://fsa-online.de/api/media/file/Auschreibug_Pokal_Frauen_2026_2027.pdf",
+      "fundstelle": "Ziff. 1.4, 5.4"
+    },
+    {
+      "dokument": "Ausschreibung FSA-Landespokal der Junioren 2026/2027",
+      "fassung": "Saison 2026/27",
+      "url": "https://fsa-online.de/api/media/file/Ausschreibung_Landespokal_Junioren_26-27.pdf",
+      "fundstelle": "Ziff. 2, 3"
+    },
+    {
+      "dokument": "Ausschreibung Ü32-Landesmeisterschaft",
+      "fassung": "Ausschreibung 2026",
+      "url": "https://fsa-online.de/api/media/file/Ausschreibung_%C3%9C32_Landesmeisterschaft_final.pdf"
+    },
+    {
+      "dokument": "Formular Reisekosten-Abrechnung Schiedsrichter (Vereinsspiele)",
+      "fassung": "PDF von 2019",
+      "url": "https://fsa-online.de/api/media/file/Spesenabrechnung_Schiedsrichter_Vereinsspiele.pdf",
+      "fundstelle": "Ankreuzfelder der Spielklassen"
+    },
+    {
+      "dokument": "Finanz- und Wirtschaftsordnung des FSA",
+      "fassung": "Stand 01.07.2026",
+      "url": "https://fsa-online.de/api/media/file/2026-07-01_Finanz_und_Wirtschaftsordnung%20FSA.pdf",
+      "fundstelle": "§ 14 Abs. 2 (Zuordnung der Sätze), § 17 Abs. 2 und 3"
+    }
+  ],
+  "klassen": [
+    {
+      "id": "fsa-h-verbandsliga",
+      "name": "Verbandsliga",
+      "mannschaftsart": "MAENNER",
+      "satzId": "h-verbandsliga"
+    },
+    {
+      "id": "fsa-h-landesliga",
+      "name": "Landesliga",
+      "auch": [
+        "Lotto-Landesliga",
+        "Landesliga Nord",
+        "Landesliga Süd"
+      ],
+      "mannschaftsart": "MAENNER",
+      "satzId": "h-landesliga"
+    },
+    {
+      "id": "fsa-h-landesklasse",
+      "name": "Landesklasse",
+      "mannschaftsart": "MAENNER",
+      "satzId": "h-landesklasse"
+    },
+    {
+      "id": "fsa-h-kreisoberliga",
+      "name": "Kreisoberliga",
+      "auch": [
+        "Stadtoberliga",
+        "Kreis- / Stadtoberliga"
+      ],
+      "mannschaftsart": "MAENNER",
+      "satzId": "h-kreis"
+    },
+    {
+      "id": "fsa-h-kreisliga",
+      "name": "Kreisliga",
+      "auch": [
+        "Stadtliga",
+        "Kreis- / Stadtliga"
+      ],
+      "mannschaftsart": "MAENNER",
+      "satzId": "h-kreis"
+    },
+    {
+      "id": "fsa-h-kreisklasse",
+      "name": "Kreisklasse",
+      "auch": [
+        "Stadtklasse",
+        "Kreis- / Stadtklasse"
+      ],
+      "mannschaftsart": "MAENNER",
+      "satzId": "h-kreis"
+    },
+    {
+      "id": "fsa-h-landespokal",
+      "name": "Landespokal",
+      "auch": [
+        "dachbleche24-Landespokal"
+      ],
+      "mannschaftsart": "MAENNER",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "fsa-h-kreispokal",
+      "name": "Kreispokal",
+      "auch": [
+        "Stadtpokal"
+      ],
+      "mannschaftsart": "MAENNER",
+      "satzId": "pokal-h-kreis",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "fsa-h-hallenlandesmeisterschaft",
+      "name": "Hallenlandesmeisterschaft",
+      "mannschaftsart": "MAENNER"
+    },
+    {
+      "id": "fsa-h-hallenkreismeisterschaft",
+      "name": "Hallenkreismeisterschaft",
+      "mannschaftsart": "MAENNER"
+    },
+    {
+      "id": "fsa-ah-ue32-landesmeisterschaft",
+      "name": "Ü32-Landesmeisterschaft",
+      "mannschaftsart": "ALTE_HERREN"
+    },
+    {
+      "id": "fsa-ah-hallenlandesmeisterschaft",
+      "name": "Hallenlandesmeisterschaft",
+      "mannschaftsart": "ALTE_HERREN"
+    },
+    {
+      "id": "fsa-f-verbandsliga",
+      "name": "Verbandsliga",
+      "auch": [
+        "Humanas Frauen-Verbandsliga"
+      ],
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-verbandsliga"
+    },
+    {
+      "id": "fsa-f-landesliga",
+      "name": "Landesliga",
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-landesliga"
+    },
+    {
+      "id": "fsa-f-regionalklasse",
+      "name": "Regionalklasse",
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-regionalklasse"
+    },
+    {
+      "id": "fsa-f-kreisoberliga",
+      "name": "Kreisoberliga",
+      "auch": [
+        "Stadtoberliga",
+        "Kreis- / Stadtoberliga"
+      ],
+      "mannschaftsart": "FRAUEN"
+    },
+    {
+      "id": "fsa-f-landespokal",
+      "name": "Landespokal",
+      "auch": [
+        "Polytan FSA-Pokal",
+        "FSA-Pokal"
+      ],
+      "mannschaftsart": "FRAUEN",
+      "satzId": "pokal-f-grossfeld",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "fsa-f-kleinfeldpokal",
+      "name": "Kleinfeldpokal",
+      "auch": [
+        "FSA-Kleinfeldpokal"
+      ],
+      "mannschaftsart": "FRAUEN",
+      "satzId": "pokal-f-kleinfeld",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "fsa-f-hallenlandesmeisterschaft",
+      "name": "Hallenlandesmeisterschaft",
+      "mannschaftsart": "FRAUEN"
+    },
+    {
+      "id": "fsa-f-hallenkreismeisterschaft",
+      "name": "Hallenkreismeisterschaft",
+      "mannschaftsart": "FRAUEN"
+    },
+    {
+      "id": "fsa-maedchen-landesmeisterschaft",
+      "name": "Landesmeisterschaft",
+      "mannschaftsart": "MAEDCHEN"
+    },
+    {
+      "id": "fsa-maedchen-landespokal",
+      "name": "Landespokal",
+      "mannschaftsart": "MAEDCHEN",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "fsa-a-verbandsliga",
+      "name": "Verbandsliga",
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-a-verbandsliga"
+    },
+    {
+      "id": "fsa-a-landesliga",
+      "name": "Landesliga",
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-a-landesliga"
+    },
+    {
+      "id": "fsa-a-kreisoberliga",
+      "name": "Kreisoberliga",
+      "auch": [
+        "Stadtoberliga",
+        "Kreis- / Stadtoberliga"
+      ],
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-a-kreisliga",
+      "name": "Kreisliga",
+      "auch": [
+        "Stadtliga",
+        "Kreis- / Stadtliga"
+      ],
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-a-kreisklasse",
+      "name": "Kreisklasse",
+      "auch": [
+        "Stadtklasse",
+        "Kreis- / Stadtklasse"
+      ],
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-a-landespokal",
+      "name": "Landespokal",
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "pokal-j-grossfeld",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "fsa-a-kreispokal",
+      "name": "Kreispokal",
+      "auch": [
+        "Stadtpokal"
+      ],
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "pokal-j-kreis",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "fsa-b-verbandsliga",
+      "name": "Verbandsliga",
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-b-verbandsliga"
+    },
+    {
+      "id": "fsa-b-landesliga",
+      "name": "Landesliga",
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-b-landesliga"
+    },
+    {
+      "id": "fsa-b-kreisoberliga",
+      "name": "Kreisoberliga",
+      "auch": [
+        "Stadtoberliga",
+        "Kreis- / Stadtoberliga"
+      ],
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-b-kreisliga",
+      "name": "Kreisliga",
+      "auch": [
+        "Stadtliga",
+        "Kreis- / Stadtliga"
+      ],
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-b-kreisklasse",
+      "name": "Kreisklasse",
+      "auch": [
+        "Stadtklasse",
+        "Kreis- / Stadtklasse"
+      ],
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-b-landespokal",
+      "name": "Landespokal",
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "pokal-j-grossfeld",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "fsa-b-kreispokal",
+      "name": "Kreispokal",
+      "auch": [
+        "Stadtpokal"
+      ],
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "pokal-j-kreis",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "fsa-c-verbandsliga",
+      "name": "Verbandsliga",
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-c-verbandsliga"
+    },
+    {
+      "id": "fsa-c-landesliga",
+      "name": "Landesliga",
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-c-landesliga"
+    },
+    {
+      "id": "fsa-c-kreisoberliga",
+      "name": "Kreisoberliga",
+      "auch": [
+        "Stadtoberliga",
+        "Kreis- / Stadtoberliga"
+      ],
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-c-kreisliga",
+      "name": "Kreisliga",
+      "auch": [
+        "Stadtliga",
+        "Kreis- / Stadtliga"
+      ],
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-c-kreisklasse",
+      "name": "Kreisklasse",
+      "auch": [
+        "Stadtklasse",
+        "Kreis- / Stadtklasse"
+      ],
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-c-landespokal",
+      "name": "Landespokal",
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "pokal-j-grossfeld",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "fsa-c-kreispokal",
+      "name": "Kreispokal",
+      "auch": [
+        "Stadtpokal"
+      ],
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "pokal-j-kreis",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "fsa-d-verbandsliga",
+      "name": "Verbandsliga",
+      "auch": [
+        "Ballfreunde.de-Verbandsliga"
+      ],
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "j-verbandsliga-twin"
+    },
+    {
+      "id": "fsa-d-landesliga",
+      "name": "Landesliga",
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "j-d-landesliga"
+    },
+    {
+      "id": "fsa-d-kreisoberliga",
+      "name": "Kreisoberliga",
+      "auch": [
+        "Stadtoberliga",
+        "Kreis- / Stadtoberliga"
+      ],
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-d-kreisliga",
+      "name": "Kreisliga",
+      "auch": [
+        "Stadtliga",
+        "Kreis- / Stadtliga"
+      ],
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-d-kreisklasse",
+      "name": "Kreisklasse",
+      "auch": [
+        "Stadtklasse",
+        "Kreis- / Stadtklasse"
+      ],
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-d-landespokal",
+      "name": "Landespokal",
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "pokal-j-kleinfeld",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "fsa-d-kreispokal",
+      "name": "Kreispokal",
+      "auch": [
+        "Stadtpokal"
+      ],
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "pokal-j-kreis",
+      "wettbewerb": "POKALSPIEL"
+    },
+    {
+      "id": "fsa-e-kreisoberliga",
+      "name": "Kreisoberliga",
+      "auch": [
+        "Stadtoberliga",
+        "Kreis- / Stadtoberliga"
+      ],
+      "mannschaftsart": "E_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-e-kreisliga",
+      "name": "Kreisliga",
+      "auch": [
+        "Stadtliga",
+        "Kreis- / Stadtliga"
+      ],
+      "mannschaftsart": "E_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-e-kreisklasse",
+      "name": "Kreisklasse",
+      "auch": [
+        "Stadtklasse",
+        "Kreis- / Stadtklasse"
+      ],
+      "mannschaftsart": "E_JUNIOREN",
+      "satzId": "j-kreis"
+    },
+    {
+      "id": "fsa-e-kreispokal",
+      "name": "Kreispokal",
+      "auch": [
+        "Stadtpokal"
+      ],
+      "mannschaftsart": "E_JUNIOREN",
+      "satzId": "pokal-j-kreis",
+      "wettbewerb": "POKALSPIEL"
+    }
+  ]
+}
