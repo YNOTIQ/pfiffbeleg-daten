@@ -21,6 +21,13 @@
       "stand": "2026-07-01",
       "fassung": 1,
       "datei": "bfv.json"
+    },
+    {
+      "kuerzel": "nofv",
+      "verband": "Nordostdeutscher Fußballverband",
+      "stand": "2026-12-04",
+      "fassung": 1,
+      "datei": "nofv.json"
     }
   ]
 }

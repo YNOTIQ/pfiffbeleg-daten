@@ -17,7 +17,8 @@ const MANNSCHAFTSARTEN = ['MAENNER', 'FRAUEN', 'MAEDCHEN', 'ALTE_HERREN', 'SONST
 const WETTBEWERBE = ['PUNKTSPIEL', 'POKALSPIEL', 'ENTSCHEIDUNGSSPIEL', 'FREUNDSCHAFTSSPIEL'];
 const FUNKTIONEN = ['SR', 'SRA', 'VIERTER', 'PATE', 'BEOBACHTER'];
 const VERKEHRSMITTEL = ['PKW', 'MOTORRAD'];
-const MAX_PAUSCHALE = 100_000; // 1.000,00 € in Cent
+// 2.000,00 € in Cent: NOFV zahlt bei sonstigen Spielen der Bundesliga bis 1.500 € (FO § 9 Nr. 7.19).
+const MAX_PAUSCHALE = 200_000;
 const MAX_JE_KM = 200; // 2,00 € in Cent
 const MAX_JE_STUNDE = 20_000; // 200,00 € in Cent
 /** Regeln, die eine Ordnung in „braucht“ nennen muss, wenn sie sie verwendet (ADR-011 im App-Repo). */

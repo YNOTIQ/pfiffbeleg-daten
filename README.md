@@ -1,6 +1,6 @@
 # Pfiffbeleg-Daten
 
-Öffentliche Daten für die App Pfiffbeleg (Spesenquittungen für Schiedsrichter). Die App lädt von hier auf Knopfdruck die Spielklassen und die Spesenordnungen eines Landesverbands, unter Einstellungen → Spielklassen und Einstellungen → Spesensätze. Dabei wird nur die Datei abgerufen, die App sendet keine Daten.
+Öffentliche Daten für die App Pfiffbeleg (Spesenquittungen für Schiedsrichter). Die App lädt von hier auf Knopfdruck die Spielklassen und die Spesenordnungen eines Landes- oder Regionalverbands, unter Einstellungen → Spielklassen und Einstellungen → Spesensätze. Dabei wird nur die Datei abgerufen, die App sendet keine Daten.
 
 ## Inhalt
 
@@ -15,9 +15,11 @@
 | `ordnungen/fsa-2026-07.json` | Spesenordnung des FSA, gültig ab 01.07.2026 |
 | `spielklassen/bfv.json` | Spielklassen des Bayerischen Fußball-Verbands, Stand 01.07.2026 |
 | `ordnungen/bfv-2026-07.json` | Spesenordnung des BFV, gültig ab 01.07.2026 |
+| `spielklassen/nofv.json` | Spielklassen des Nordostdeutschen Fußballverbands (Regionalliga Nordost, NOFV-Oberliga, Frauen- und Junioren-Regionalligen), Stand 04.12.2026 |
+| `ordnungen/nofv-2026-07.json` | Spesenordnung des NOFV, gültig ab 01.07.2026 (Finanzordnung § 9) |
 | `ordnungen/tfv-2026-07-f2.json`, `tfv-2025-07-f2.json`, `bfv-2026-07-f2.json` | Zweite Fassung dieser drei Ordnungen: dazu die Turniersätze nach Dauer |
 
-Kennungen von Ordnungen und Spielklassen beginnen mit dem Kürzel des Verbands (`tfv-`, `fsa-`, `bfv-`).
+Kennungen von Ordnungen und Spielklassen beginnen mit dem Kürzel des Verbands (`tfv-`, `fsa-`, `bfv-`, `nofv-`).
 
 ## Dateien ändern sich nicht
 
@@ -73,7 +75,7 @@ Die Dateien werden aus dem Quelltext der App erzeugt und hier unverändert abgel
 - Ein Pull Request lässt sich erst mergen, wenn die Prüfung `pruefen` bestanden ist.
 - Die Prüfung lehnt jeden Pull Request ab, der eine vorhandene Datei unter `ordnungen/` oder `spielklassen/` ändert, umbenennt oder löscht. Ausgenommen sind nur die beiden Dateien `verzeichnis.json`.
 
-Die Prüfung (`pruefen.mjs`, läuft ohne Abhängigkeiten mit `node pruefen.mjs`) kontrolliert jede Datei: gültiges JSON, erwartete Felder, Kennungen, Beträge im Rahmen (Pauschalen bis 1.000 €, Kilometersätze bis 2 €) und dass jede Spielklasse auf einen Satz zeigt, den die aktuelle Ordnung des Verbands kennt. Dateien, die nicht im Verzeichnis stehen, werden abgelehnt.
+Die Prüfung (`pruefen.mjs`, läuft ohne Abhängigkeiten mit `node pruefen.mjs`) kontrolliert jede Datei: gültiges JSON, erwartete Felder, Kennungen, Beträge im Rahmen (Pauschalen bis 2.000 €, Kilometersätze bis 2 €) und dass jede Spielklasse auf einen Satz zeigt, den die aktuelle Ordnung des Verbands kennt. Dateien, die nicht im Verzeichnis stehen, werden abgelehnt.
 
 ## Quellen der FSA-Daten
 
