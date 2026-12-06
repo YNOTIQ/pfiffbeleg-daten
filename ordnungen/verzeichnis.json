@@ -65,6 +65,15 @@
       "name": "BFV Spesenordnung 2026/27",
       "gueltigAb": "2026-07-01",
       "datei": "bfv-2026-07-f2.json"
+    },
+    {
+      "verband": "nofv",
+      "verbandName": "Nordostdeutscher FV",
+      "id": "nofv-2026-07",
+      "fassung": 1,
+      "name": "NOFV Spesenordnung 2026/27",
+      "gueltigAb": "2026-07-01",
+      "datei": "nofv-2026-07.json"
     }
   ]
 }

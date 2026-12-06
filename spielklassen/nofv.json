@@ -1,0 +1,148 @@
+{
+  "format": 1,
+  "id": "nofv-2026-07",
+  "kuerzel": "nofv",
+  "verband": "Nordostdeutscher Fußballverband",
+  "herausgeber": "Nordostdeutscher Fußballverband e. V.",
+  "stand": "2026-12-04",
+  "quellen": [
+    {
+      "dokument": "Spielordnung des NOFV",
+      "fassung": "geändert 04.12.2026",
+      "url": "https://www.nofv-online.de/files/Inhalt/Downloads/satzungen%20und%20ordnungen/02_Spielordnung.pdf",
+      "fundstelle": "§ 3 Nr. 2, § 4 Nr. 1"
+    },
+    {
+      "dokument": "Durchführungsbestimmungen zur Regionalliga Nordost der Herren",
+      "fassung": "Spieljahr 2026/27",
+      "fundstelle": "§ 1"
+    },
+    {
+      "dokument": "Durchführungsbestimmungen zur NOFV-Herren-Oberliga",
+      "fassung": "Spieljahr 2026/27",
+      "fundstelle": "Staffeln Nord und Süd"
+    },
+    {
+      "dokument": "Durchführungsbestimmungen Junioren-Regionalligen und Junioren-Vereinspokal",
+      "fassung": "Spieljahr 2026/27"
+    },
+    {
+      "dokument": "Finanzordnung des NOFV",
+      "fassung": "in Kraft seit 04.12.2026",
+      "url": "https://www.nofv-online.de/files/Inhalt/Downloads/satzungen%20und%20ordnungen/06_Finanzordnung.pdf",
+      "fundstelle": "§ 9 Nr. 7 (Zuordnung der Sätze)"
+    }
+  ],
+  "klassen": [
+    {
+      "id": "nofv-h-regionalliga",
+      "name": "Regionalliga Nordost",
+      "auch": [
+        "Herren-Regionalliga",
+        "Herren-Regionalliga Nordost"
+      ],
+      "mannschaftsart": "MAENNER",
+      "satzId": "h-regionalliga"
+    },
+    {
+      "id": "nofv-h-oberliga-nord",
+      "name": "NOFV-Oberliga Nord",
+      "auch": [
+        "Oberliga Nord",
+        "Herren-Oberliga Nord"
+      ],
+      "mannschaftsart": "MAENNER",
+      "satzId": "h-oberliga"
+    },
+    {
+      "id": "nofv-h-oberliga-sued",
+      "name": "NOFV-Oberliga Süd",
+      "auch": [
+        "Oberliga Süd",
+        "Herren-Oberliga Süd"
+      ],
+      "mannschaftsart": "MAENNER",
+      "satzId": "h-oberliga"
+    },
+    {
+      "id": "nofv-f-regionalliga",
+      "name": "Frauen-Regionalliga",
+      "auch": [
+        "Frauen-Regionalliga Nordost"
+      ],
+      "mannschaftsart": "FRAUEN",
+      "satzId": "f-regionalliga"
+    },
+    {
+      "id": "nofv-a-regionalliga",
+      "name": "A-Junioren-Regionalliga",
+      "auch": [
+        "NOFV-A-Junioren-Regionalliga"
+      ],
+      "mannschaftsart": "A_JUNIOREN",
+      "satzId": "j-a-regionalliga"
+    },
+    {
+      "id": "nofv-b-regionalliga",
+      "name": "B-Junioren-Regionalliga",
+      "auch": [
+        "NOFV-B-Junioren-Regionalliga"
+      ],
+      "mannschaftsart": "B_JUNIOREN",
+      "satzId": "j-bc-regionalliga"
+    },
+    {
+      "id": "nofv-c-regionalliga",
+      "name": "C-Junioren-Regionalliga",
+      "auch": [
+        "NOFV-C-Junioren-Regionalliga"
+      ],
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-bc-regionalliga"
+    },
+    {
+      "id": "nofv-b-vereinspokal",
+      "name": "Junioren-Vereinspokal",
+      "auch": [
+        "NOFV-Junioren-Vereinspokal"
+      ],
+      "mannschaftsart": "B_JUNIOREN",
+      "wettbewerb": "POKALSPIEL",
+      "satzId": "j-vereinspokal"
+    },
+    {
+      "id": "nofv-c-vereinspokal",
+      "name": "Junioren-Vereinspokal",
+      "auch": [
+        "NOFV-Junioren-Vereinspokal"
+      ],
+      "mannschaftsart": "C_JUNIOREN",
+      "wettbewerb": "POKALSPIEL",
+      "satzId": "j-vereinspokal"
+    },
+    {
+      "id": "nofv-c-talente-u14",
+      "name": "U 14-Talente-Spielrunde",
+      "auch": [
+        "U14-Talente-Spielrunde"
+      ],
+      "mannschaftsart": "C_JUNIOREN",
+      "satzId": "j-talente-u14"
+    },
+    {
+      "id": "nofv-d-talente-u13",
+      "name": "U 13-Talente-Spielrunde",
+      "auch": [
+        "U13-Talente-Spielrunde"
+      ],
+      "mannschaftsart": "D_JUNIOREN",
+      "satzId": "j-talente-u13"
+    },
+    {
+      "id": "nofv-futsal-regionalliga",
+      "name": "Futsal-Regionalliga",
+      "mannschaftsart": "MAENNER",
+      "satzId": "futsal-regionalliga"
+    }
+  ]
+}
